@@ -1,0 +1,20 @@
+.industries-home {
+  scroll-margin-top: var(--header-h, 136px);
+}
+
+.industry-overview {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  cursor: zoom-in;
+}
+
+.industry-overview img {
+  width: 100%;
+  height: auto;
+}
+
+.industry-overview:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 6px;
+}
