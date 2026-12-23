@@ -28,6 +28,7 @@
 <link rel="stylesheet" href="/style.css?v=5d537a4e"><link rel="stylesheet" href="/print.css?v=973d605f" media="print">
 <link rel="stylesheet" href="/product.css?v=023e555d">
 <link rel="stylesheet" href="/about-intro.css?v=10f15407">
+<link rel="stylesheet" href="/cert-carousel.css?v=d1cd190c">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://www.sealion-tech.com/"},{"@type":"ListItem","position":2,"name":"关于海狮","item":"https://www.sealion-tech.com/about"}]}</script>
 </head>
 <body class="">
@@ -230,7 +231,8 @@
         <h2>不是数字，是证书</h2>
         <p class="lead">60 项知识产权、CE 与体系认证。下面 16 张是原件，编号可查，完整清单向工程师索取。</p>
       </div>
-      <div class="cert-grid">
+      <div class="cert-carousel" data-cert-carousel role="region" aria-label="资质荣誉证书轮播">
+      <div class="cert-grid" id="cert-carousel-track" data-cert-track>
         <figure class="cert">
           <span class="cert-kind">发明专利</span>
           <a href="/assets/certs/ip-01.jpg" class="cert-link" data-lightbox="certs" aria-label="放大查看：一种适用于小管径管材的表面缺陷的低成本视觉检测装置及方法"><img src="/assets/certs/ip-01.jpg" alt="一种适用于小管径管材的表面缺陷的低成本视觉检测装置及方法" loading="lazy" width="600" height="800"></a>
@@ -296,6 +298,26 @@
           <a href="/assets/certs/aaa-credit.jpg" class="cert-link" data-lightbox="certs" aria-label="放大查看：AAA级信用企业"><img src="/assets/certs/aaa-credit.jpg" alt="AAA级信用企业" loading="lazy" width="800" height="532"></a>
           <figcaption><span class="cert-t">AAA 级信用企业</span><code class="cert-no">有效期 2024.09–2027.09</code></figcaption>
         </figure>
+      </div>
+      <div class="cert-carousel__controls" data-cert-controls hidden>
+        <button type="button" data-cert-prev aria-controls="cert-carousel-track" aria-label="上一页证书（左方向键）">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 6-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>上一页</span>
+        </button>
+        <span class="cert-carousel__page" data-cert-page data-format="第 {page} / {pages} 页"></span>
+        <button type="button" data-cert-next aria-controls="cert-carousel-track" aria-label="下一页证书（右方向键）">
+          <span>下一页</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" data-cert-toggle aria-controls="cert-carousel-track" aria-label="暂停证书轮播"
+                data-pause-label="暂停证书轮播" data-resume-label="继续证书轮播" data-pause-text="暂停" data-resume-text="继续">
+          <svg class="cert-carousel__pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5h3v14H8zm5 0h3v14h-3z"/></svg>
+          <svg class="cert-carousel__play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="m9 5 11 7-11 7z"/></svg>
+          <span data-cert-toggle-text>暂停</span>
+        </button>
+      </div>
+      <p class="cert-carousel__hint" data-cert-hint hidden>鼠标移入暂停，左右方向键或翻页按钮查看证书。</p>
+      <p class="sr-only" data-cert-announcement aria-live="polite" aria-atomic="true"></p>
       </div>
       <a class="arrow-link certs-all" href="/ip.html">完整的 60 项知识产权清单 →</a>
     </div>
@@ -409,5 +431,6 @@
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 <script src="/assets/nav.js?v=1bed07ca" defer></script>
 <script src="/assets/back-to-top.js?v=6fe84c7e" defer></script>
+<script src="/assets/cert-carousel.js?v=17905d7b" defer></script>
 </body>
 </html>

@@ -28,6 +28,7 @@
 <link rel="stylesheet" href="/style.css?v=5d537a4e"><link rel="stylesheet" href="/print.css?v=973d605f" media="print">
 <link rel="stylesheet" href="/product.css?v=023e555d">
 <link rel="stylesheet" href="/about-intro.css?v=10f15407">
+<link rel="stylesheet" href="/cert-carousel.css?v=d1cd190c">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.sealion-tech.com/en/"},{"@type":"ListItem","position":2,"name":"About Sealion","item":"https://www.sealion-tech.com/en/about"}]}</script>
 </head>
 <body class="">
@@ -188,7 +189,8 @@
         <h2>Not a number — the documents</h2>
         <p class="lead">60 intellectual property registrations, plus CE, system certification, and honors. These 16 are the originals — patents and copyrights trace to a registration number, honors show their validity period. Ask an engineer for the full list.</p>
       </div>
-      <div class="cert-grid">
+      <div class="cert-carousel" data-cert-carousel role="region" aria-label="Certificates and honors carousel">
+      <div class="cert-grid" id="cert-carousel-track" data-cert-track>
         <figure class="cert">
           <span class="cert-kind">Invention patent</span>
           <a href="/assets/certs/ip-01.jpg" class="cert-link" data-lightbox="certs" aria-label="Enlarge: Low-cost visual inspection of surface defects on small-diameter pipe"><img src="/assets/certs/ip-01.jpg" alt="Low-cost visual inspection of surface defects on small-diameter pipe" loading="lazy" width="600" height="800"></a>
@@ -254,6 +256,26 @@
           <a href="/assets/certs/aaa-credit.jpg" class="cert-link" data-lightbox="certs" aria-label="Enlarge: AAA Credit Enterprise"><img src="/assets/certs/aaa-credit.jpg" alt="AAA Credit Enterprise" loading="lazy" width="800" height="532"></a>
           <figcaption><span class="cert-t">AAA Credit Enterprise</span><code class="cert-no">Valid 2024.09–2027.09</code></figcaption>
         </figure>
+      </div>
+      <div class="cert-carousel__controls" data-cert-controls hidden>
+        <button type="button" data-cert-prev aria-controls="cert-carousel-track" aria-label="Previous certificate page (left arrow key)">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 6-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Previous</span>
+        </button>
+        <span class="cert-carousel__page" data-cert-page data-format="Page {page} of {pages}"></span>
+        <button type="button" data-cert-next aria-controls="cert-carousel-track" aria-label="Next certificate page (right arrow key)">
+          <span>Next</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" data-cert-toggle aria-controls="cert-carousel-track" aria-label="Pause certificate rotation"
+                data-pause-label="Pause certificate rotation" data-resume-label="Resume certificate rotation" data-pause-text="Pause" data-resume-text="Play">
+          <svg class="cert-carousel__pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5h3v14H8zm5 0h3v14h-3z"/></svg>
+          <svg class="cert-carousel__play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="m9 5 11 7-11 7z"/></svg>
+          <span data-cert-toggle-text>Pause</span>
+        </button>
+      </div>
+      <p class="cert-carousel__hint" data-cert-hint hidden>Hover to pause. Browse with the left/right arrow keys or the page buttons.</p>
+      <p class="sr-only" data-cert-announcement aria-live="polite" aria-atomic="true"></p>
       </div>
       <a class="arrow-link certs-all" href="/en/ip.html">The full list of 60 IP registrations →</a>
     </div>
@@ -367,5 +389,6 @@
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 <script src="/assets/nav.js?v=1bed07ca" defer></script>
 <script src="/assets/back-to-top.js?v=6fe84c7e" defer></script>
+<script src="/assets/cert-carousel.js?v=17905d7b" defer></script>
 </body>
 </html>
