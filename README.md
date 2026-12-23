@@ -1,6 +1,6 @@
 # sealion-tech.com — 广州海狮软件科技有限公司官网
 
-纯静态站。**站点根 = `public/` 子目录**（不是仓库根）。无框架、无构建工具、无后端。
+官网以 `public/` 为静态站点根目录。内容管理由同一 Worker 的 `admin/` 模块提供，使用独立的持久存储。详见 [后台运维说明](admin/README.md)。
 Cloudflare Workers 绑定本仓库，push 到 `main` 后自动构建（约 60 秒）上线。
 
 ## 部署
@@ -23,8 +23,10 @@ wrangler.jsonc       Cloudflare Workers 配置（静态资产目录 = ./public�
 
 ```bash
 python3 tools/build.py
+python3 tools/admin_catalog.py
 python3 tools/check.py --quick
 python3 -m unittest discover -s tests
+node --test admin/test/*.test.mjs
 ```
 
 ## 结构

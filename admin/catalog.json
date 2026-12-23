@@ -1,0 +1,1286 @@
+{
+  "home-zh": {
+    "id": "home-zh",
+    "group": "home",
+    "lang": "zh",
+    "title": "首页轮播、数据与行业应用",
+    "path": "/",
+    "cover": "/assets/home-banner/gravimetric-installation.webp"
+  },
+  "intro-zh": {
+    "id": "intro-zh",
+    "group": "intro",
+    "lang": "zh",
+    "title": "企业介绍与价值观",
+    "path": "/about"
+  },
+  "cert-zh": {
+    "id": "cert-zh",
+    "group": "cert",
+    "lang": "zh",
+    "title": "资质荣誉",
+    "path": "/about",
+    "cover": "/assets/certs/ip-01.jpg"
+  },
+  "product-zh-pipe-cloud-monitoring": {
+    "id": "product-zh-pipe-cloud-monitoring",
+    "group": "product",
+    "lang": "zh",
+    "title": "管道 · 挤出云远程监控系统",
+    "path": "/pipe/cloud-monitoring",
+    "cover": "/assets/products2/cloud-monitoring.jpg"
+  },
+  "product-zh-pipe-gravimetric": {
+    "id": "product-zh-pipe-gravimetric",
+    "group": "product",
+    "lang": "zh",
+    "title": "管道 · 米重控制系统",
+    "path": "/pipe/gravimetric",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "product-zh-pipe-intelligent-inspection": {
+    "id": "product-zh-pipe-intelligent-inspection",
+    "group": "product",
+    "lang": "zh",
+    "title": "管道 · 管材在线智能检测系统",
+    "path": "/pipe/intelligent-inspection",
+    "cover": "/assets/2026/core/core-inspection.webp"
+  },
+  "product-zh-pipe-masterbatch-weighing": {
+    "id": "product-zh-pipe-masterbatch-weighing",
+    "group": "product",
+    "lang": "zh",
+    "title": "管道 · 米重色母系统称重版",
+    "path": "/pipe/masterbatch-weighing",
+    "cover": "/assets/2026/core/core-masterbatch-weighing.webp"
+  },
+  "product-zh-pipe-masterbatch": {
+    "id": "product-zh-pipe-masterbatch",
+    "group": "product",
+    "lang": "zh",
+    "title": "管道 · 米重色母控制系统",
+    "path": "/pipe/masterbatch",
+    "cover": "/assets/2026/core/core-masterbatch.webp"
+  },
+  "product-zh-pipe-multi-dosing": {
+    "id": "product-zh-pipe-multi-dosing",
+    "group": "product",
+    "lang": "zh",
+    "title": "管道 · 多路同步下料，每一路各自称重",
+    "path": "/pipe/multi-dosing",
+    "cover": "/assets/2026/core/core-multi-dosing.webp"
+  },
+  "product-zh-pipe-quality-storage": {
+    "id": "product-zh-pipe-quality-storage",
+    "group": "product",
+    "lang": "zh",
+    "title": "管道 · 管材质量安全入库系统",
+    "path": "/pipe/quality-storage",
+    "cover": "/assets/2026/core/core-quality-storage.webp"
+  },
+  "product-zh-pipe-ultrasonic-big": {
+    "id": "product-zh-pipe-ultrasonic-big",
+    "group": "product",
+    "lang": "zh",
+    "title": "管道 · 超声波在线测厚系统（大管）",
+    "path": "/pipe/ultrasonic-big",
+    "cover": "/assets/2026/core/core-ultrasonic.webp"
+  },
+  "product-zh-pipe-ultrasonic-small": {
+    "id": "product-zh-pipe-ultrasonic-small",
+    "group": "product",
+    "lang": "zh",
+    "title": "管道 · 超声波在线测厚系统（小管）",
+    "path": "/pipe/ultrasonic-small",
+    "cover": "/assets/2026/core/core-ultrasonic-2.webp"
+  },
+  "product-zh-cable-cloud-monitoring": {
+    "id": "product-zh-cable-cloud-monitoring",
+    "group": "product",
+    "lang": "zh",
+    "title": "线缆 · 几条线缆产线，在一块屏上看完",
+    "path": "/cable/cloud-monitoring",
+    "cover": ""
+  },
+  "product-zh-cable-gravimetric": {
+    "id": "product-zh-cable-gravimetric",
+    "group": "product",
+    "lang": "zh",
+    "title": "线缆 · 护套多包的那零点几毫米，一年是多少料？",
+    "path": "/cable/gravimetric",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "product-zh-cable-laser-caliper": {
+    "id": "product-zh-cable-laser-caliper",
+    "group": "product",
+    "lang": "zh",
+    "title": "线缆 · 外径与椭圆度，双轴同步、不碰产品",
+    "path": "/cable/laser-caliper",
+    "cover": "/assets/2026/core/core-laser-gauge.webp"
+  },
+  "product-zh-cable-masterbatch-weighing": {
+    "id": "product-zh-cable-masterbatch-weighing",
+    "group": "product",
+    "lang": "zh",
+    "title": "线缆 · 每一份色母都过秤，不靠估",
+    "path": "/cable/masterbatch-weighing",
+    "cover": "/assets/2026/core/core-masterbatch-weighing.webp"
+  },
+  "product-zh-cable-masterbatch": {
+    "id": "product-zh-cable-masterbatch",
+    "group": "product",
+    "lang": "zh",
+    "title": "线缆 · 颜色对了，色母也别多加",
+    "path": "/cable/masterbatch",
+    "cover": "/assets/2026/core/core-masterbatch.webp"
+  },
+  "product-zh-cable-multi-dosing": {
+    "id": "product-zh-cable-multi-dosing",
+    "group": "product",
+    "lang": "zh",
+    "title": "线缆 · 多路同步下料，每一路各自称重",
+    "path": "/cable/multi-dosing",
+    "cover": "/assets/2026/core/core-multi-dosing.webp"
+  },
+  "product-zh-cable-ultrasonic-small": {
+    "id": "product-zh-cable-ultrasonic-small",
+    "group": "product",
+    "lang": "zh",
+    "title": "线缆 · Φ2–50mm，护套厚薄不必等切开",
+    "path": "/cable/ultrasonic-small",
+    "cover": "/assets/2026/core/core-ultrasonic-2.webp"
+  },
+  "industry-zh-industries-cable-sheathing": {
+    "id": "industry-zh-industries-cable-sheathing",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · 电缆护套",
+    "path": "/industries/cable-sheathing",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-corrugated-pipe": {
+    "id": "industry-zh-industries-corrugated-pipe",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · 波纹管 / 缠绕管",
+    "path": "/industries/corrugated-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-film": {
+    "id": "industry-zh-industries-film",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · 吹膜 / 流延",
+    "path": "/industries/film",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-masterbatch-compounds": {
+    "id": "industry-zh-industries-masterbatch-compounds",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · 色母与改性料",
+    "path": "/industries/masterbatch-compounds",
+    "cover": "/assets/2026/core/core-masterbatch.webp"
+  },
+  "industry-zh-industries-medical-catheter": {
+    "id": "industry-zh-industries-medical-catheter",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · 医疗导管",
+    "path": "/industries/medical-catheter",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-meltblown": {
+    "id": "industry-zh-industries-meltblown",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · 熔喷布",
+    "path": "/industries/meltblown",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-pe-gas-pipe": {
+    "id": "industry-zh-industries-pe-gas-pipe",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · PE 燃气管",
+    "path": "/industries/pe-gas-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-pe-water-pipe": {
+    "id": "industry-zh-industries-pe-water-pipe",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · PE 给水管",
+    "path": "/industries/pe-water-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-plastic-piping": {
+    "id": "industry-zh-industries-plastic-piping",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · 塑料管道",
+    "path": "/industries/plastic-piping",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-ppr-pipe": {
+    "id": "industry-zh-industries-ppr-pipe",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · PPR 管",
+    "path": "/industries/ppr-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-pvc-pipe": {
+    "id": "industry-zh-industries-pvc-pipe",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · PVC 管",
+    "path": "/industries/pvc-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-zh-industries-sheet-board": {
+    "id": "industry-zh-industries-sheet-board",
+    "group": "industry",
+    "lang": "zh",
+    "title": "行业 · 片材板材挤出",
+    "path": "/industries/sheet-board",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "case-zh-cases-gravimetric": {
+    "id": "case-zh-cases-gravimetric",
+    "group": "case",
+    "lang": "zh",
+    "title": "案例 · 米重案例",
+    "path": "/cases/gravimetric",
+    "cover": "/assets/cases/triple-coextrusion-gravimetric-hd.jpg"
+  },
+  "case-zh-cases-masterbatch": {
+    "id": "case-zh-cases-masterbatch",
+    "group": "case",
+    "lang": "zh",
+    "title": "案例 · 米重色母案例",
+    "path": "/cases/masterbatch",
+    "cover": "/assets/cases/masterbatch-case-01-hd.jpg"
+  },
+  "case-zh-cases-ultrasonic": {
+    "id": "case-zh-cases-ultrasonic",
+    "group": "case",
+    "lang": "zh",
+    "title": "案例 · 超声波案例",
+    "path": "/cases/ultrasonic",
+    "cover": "/assets/cases/大超声波01.jpg"
+  },
+  "news-zh-training-2026": {
+    "id": "news-zh-training-2026",
+    "group": "news",
+    "lang": "zh",
+    "title": "以技为擎，向新而行 | 海狮科技 2026 新春产品技术培训大会圆满启幕",
+    "path": "/news/training-2026",
+    "cover": "/assets/news/training-2026.jpg",
+    "values": {
+      "title": "以技为擎，向新而行 | 海狮科技 2026 新春产品技术培训大会圆满启幕",
+      "date": "2026-03-05",
+      "category": "company",
+      "summary": "面向销售与服务团队的产品技术培训，围绕八套系统的原理、配置与现场问题展开。",
+      "cover": "/assets/news/training-2026.jpg",
+      "body": "面向销售与服务团队的产品技术培训，围绕八套系统的原理、配置与现场问题展开。"
+    }
+  },
+  "news-zh-cny-2026": {
+    "id": "news-zh-cny-2026",
+    "group": "news",
+    "lang": "zh",
+    "title": "春节放假通知",
+    "path": "/news/cny-2026",
+    "cover": "/assets/news/cny-2026.jpg",
+    "values": {
+      "title": "春节放假通知",
+      "date": "2026-02-02",
+      "category": "company",
+      "summary": "2026 丙午马年新春将至，海狮科技谨向您致以最诚挚的新春祝福：祝您新春快乐、阖家幸福、万事顺遂、马到成功！",
+      "cover": "/assets/news/cny-2026.jpg",
+      "body": "2026 丙午马年新春将至，海狮科技谨向您致以最诚挚的新春祝福：祝您新春快乐，阖家幸福，万事顺遂，马到成功！"
+    }
+  },
+  "news-zh-expo-2026": {
+    "id": "news-zh-expo-2026",
+    "group": "news",
+    "lang": "zh",
+    "title": "海狮科技与您相约 2026 国际橡塑展",
+    "path": "/news/expo-2026",
+    "cover": "/assets/news/expo-2026.jpg",
+    "values": {
+      "title": "海狮科技与您相约 2026 国际橡塑展",
+      "date": "2026-01-04",
+      "category": "exhibition",
+      "summary": "第三十八届 CHINAPLAS 国际橡塑展，2026 年 4 月 21–24 日，上海·国家会展中心（虹桥）。",
+      "cover": "/assets/news/expo-2026.jpg",
+      "body": "尊敬的全球橡塑行业同仁，海狮科技诚挚邀请您参加 2026 年 4 月 21–24 日在上海·国家会展中心（虹桥）举办的第三十八届“CHINAPLAS 国际橡塑展”。CHINAPLAS 为亚洲最具规模之橡塑业展会，更聚产业之力，持续为行业创新与发展注入澎湃动能。\n届时欢迎莅临参观我司展台 7.1G46，我司将携带多款创新产品亮相 CHINAPLAS 2026。广州海狮软件科技有限公司作为塑料挤出生产行业智能化升级的引领者，真诚期待与您相聚上海！让我们携手再启征程，同心筑梦、聚力赋能，推动行业提质跃升，共享发展丰硕成果！顺颂商祺！"
+    }
+  },
+  "news-zh-hightech-2025": {
+    "id": "news-zh-hightech-2025",
+    "group": "news",
+    "lang": "zh",
+    "title": "捷报！海狮科技高新再认定，彰显技术硬实力",
+    "path": "/news/hightech-2025",
+    "cover": "/assets/news/hightech-2025.jpg",
+    "values": {
+      "title": "捷报！海狮科技高新再认定，彰显技术硬实力",
+      "date": "2025-11-05",
+      "category": "company",
+      "summary": "近日，广州海狮软件科技有限公司传来重磅捷报——公司顺利通过第 4 次高新技术企业认定。这是对企业持续创新能力与核心技术实力的权威认可，更是全体海狮人历经三年筹备、聚力攻坚的成果。",
+      "cover": "/assets/news/hightech-2025.jpg",
+      "body": "近日，广州海狮软件科技有限公司传来重磅捷报——公司顺利通过第4次高新技术企业认定，这是对企业持续创新能力与核心技术实力的权威认可，更是全体海狮人历经三年筹备、聚力攻坚的辉煌成果。 高新技术企业认定是衡量企业技术创新能力、研发实力与行业竞争力的核心标尺。\n自成立以来，海狮软件始终聚焦工业自动化领域，深耕挤出生产智能测控系统、米重控制系统等核心产品的技术研发与迭代，以技术创新驱动产品升级，为行业客户提供专业可靠的自动化解决方案。此次第4次通过认定，并非终点，而是新的起点。\n三年筹备期间，从技术攻关到成果转化，从团队协作到体系完善，每一步都凝聚着海狮人的专注与坚持。这份荣誉，不仅是国家对企业创新成果的肯定，更是客户与市场对海狮软件技术实力的信任佐证。 未来，广州海狮软件将以此次认定为契机，持续加大研发投入，深耕工业自动化核心技术领域，以更优质的产品与服务赋能行业发展，书写创新驱动的崭新篇章！"
+    }
+  },
+  "news-zh-recruit-2025": {
+    "id": "news-zh-recruit-2025",
+    "group": "news",
+    "lang": "zh",
+    "title": "海狮人才招聘－欢迎优秀的你加入我们",
+    "path": "/news/recruit-2025",
+    "cover": "/assets/news/recruit-2025.jpg",
+    "values": {
+      "title": "海狮人才招聘－欢迎优秀的你加入我们",
+      "date": "2025-09-25",
+      "category": "company",
+      "summary": "火热招聘中。广州海狮软件科技有限公司成立于 2008 年，是一家以技术创新为核心的高新技术企业，专注工业挤出生产智能测控系统的研发、生产与销售，致力于推动制造业数字化、智能化升级。技术体系涵盖硬件 EDA 设计、DSP 研发、软件开发与电气控制系统设计，具备从核心算法到整机应用的全链条研发能力。",
+      "cover": "/assets/news/recruit-2025.jpg",
+      "body": "火热招聘中。广州海狮软件科技有限公司成立于 2008 年，是一家以技术创新为核心的高新技术企业，专注工业挤出生产智能测控系统的研发、生产与销售，致力于推动制造业数字化、智能化升级。\n公司技术体系完善，涵盖硬件 EDA 设计、DSP 研发、软件开发与电气控制系统设计，具备从核心算法到整机应用的全链条研发能力。\n核心产品包括米重控制系统、超声波在线测厚系统、米重色母控制系统、精密色母机、管材质量安全入库系统、管材在线智能检测系统等，为塑料管材和线缆行业提供高效、精准、可视化、数字化工厂解决方案。\n海狮科技已获得 60 余项国家专利和软件著作权，荣获“高新技术企业”“专精特新企业”“科技小巨人企业”“瞪羚企业”等多项荣誉，彰显我司卓越的技术实力与行业影响力。\n海狮科技秉承“专业、专注、专心、专诚”的精神，持续以智能化技术与创新方案助力客户降本增效，共建高效、绿色、智慧的未来工厂。"
+    }
+  },
+  "news-zh-award-2025": {
+    "id": "news-zh-award-2025",
+    "group": "news",
+    "lang": "zh",
+    "title": "喜讯！海狮“超声波在线测厚系统”入选“广东省名优高新技术产品”",
+    "path": "/news/award-2025",
+    "cover": "/assets/news/award-2025.jpg",
+    "values": {
+      "title": "喜讯！海狮“超声波在线测厚系统”入选“广东省名优高新技术产品”",
+      "date": "2025-08-26",
+      "category": "company",
+      "summary": "超声波在线测控系统凭借卓越的技术实力、稳定的产品性能及广泛的应用价值，成功斩获“广东省名优高新技术产品”称号。这一荣誉不仅是对产品技术含量的高度认可，更是对我司在精密测控领域深耕细作的有力见证。",
+      "cover": "/assets/news/award-2025.jpg",
+      "body": "近日，我司传来振奋人心的好消息——超声波在线测控系统凭借卓越的技术实力、稳定的产品性能及广泛的应用价值，成功斩获“广东省名优高新技术产品”称号！这一荣誉不仅是对产品技术含量的高度认可，更是对我司在精密测控领域深耕细作的有力见证。"
+    }
+  },
+  "news-zh-expo-2025": {
+    "id": "news-zh-expo-2025",
+    "group": "news",
+    "lang": "zh",
+    "title": "海狮与您相约深圳 2025 国际橡塑展",
+    "path": "/news/expo-2025",
+    "cover": "/assets/news/expo-2025.jpg",
+    "values": {
+      "title": "海狮与您相约深圳 2025 国际橡塑展",
+      "date": "2025-03-31",
+      "category": "exhibition",
+      "summary": "展位 8P53。携自主研发的最新产品与创新解决方案亮相 2025 国际橡塑展。",
+      "cover": "/assets/news/expo-2025.jpg",
+      "body": "展位 8P53。携自主研发的最新产品与创新解决方案亮相 2025 国际橡塑展。"
+    }
+  },
+  "news-zh-expo-2020": {
+    "id": "news-zh-expo-2020",
+    "group": "news",
+    "lang": "zh",
+    "title": "2020 中国国际塑料展",
+    "path": "/news/expo-2020",
+    "cover": "/assets/news/expo-2020.jpg",
+    "values": {
+      "title": "2020 中国国际塑料展",
+      "date": "2020-09-03",
+      "category": "exhibition",
+      "summary": "2020 中国国际塑料展暨第四届塑料新材料、新技术、新装备、新产品展览会，设智能装备展区。",
+      "cover": "/assets/news/expo-2020.jpg",
+      "body": "2020 中国国际塑料展暨第四届塑料新材料、新技术、新装备、新产品展览会，设智能装备展区。"
+    }
+  },
+  "news-zh-interview-2020": {
+    "id": "news-zh-interview-2020",
+    "group": "news",
+    "lang": "zh",
+    "title": "现代管业专访海狮科技总经理罗锡阳先生",
+    "path": "/news/interview-2020",
+    "cover": "/assets/news/interview-2020.jpg",
+    "values": {
+      "title": "现代管业专访海狮科技总经理罗锡阳先生",
+      "date": "2020-08",
+      "category": "company",
+      "summary": "现代管业融媒体中心陪同中农水协现代管业专委会秘书处走访会员单位，特别策划“企业品牌访谈录”系列报道。7 月 24 日在广州科学城采访了广州海狮软件科技有限公司总经理罗锡阳先生，谈他如何通过米重控制、在线检测等工业控制系统，为管道行业产品质量保驾护航。",
+      "cover": "/assets/news/interview-2020.jpg",
+      "body": "近日，现代管业融媒体中心陪同中农水协现代管业专委会秘书处走访会员单位，为塑料制造业传递优秀品牌，特别策划了“企业品牌访谈录”系列报道。7月24日，笔者在广州科学城有幸采访到十多年来一直致力于管道行业工业控制系统研发、生产、销售的高新企业创始人——广州海狮软件科技有限公司总经理罗锡阳先生，听听他是如何通过米重控制、在线检测等工业控制系统来为管道行业产品质量保驾护航的。\n广州海狮软件科技有限公司总经理罗锡阳先生\n一走进广州海狮的办公区域，创新技术公司特有的气息就扑面而来：装修简洁的办公室里，窗外果树飘香，窗内一群编写代码的工程师正在忙碌着。在工厂核心区，团队正在安静的加工着设备。“欢迎大家来海狮参观指导，先来看看我们最新研发的‘挤出云’。”广州海狮软件科技有限公司总经理罗锡阳刚刚见面，就迫不及待地介绍起了他们最新研发成功的新系统。\n“我们的产品开发是根据国内用户的实际需求来研发的，具有非常强的针对性。”技术研发出身的罗总见到笔者，便开门见山的介绍起米重控制系统的研发经历。\n以往，很多厂家在开机过程中生产出来的管道重量不准确，忽高忽低，只能出来很长一段管材才知道管材的厚薄，还需经过多次调整方能符合品质要求，造成大量物流、时间和人工的浪费。更重要的是，完全依赖操作工人的经验和生产技巧，生产过程无法监控，经常会导致管材米重变化不均，管材偏差不可预知的现象发生，不可避免地产生大量废料。\n如何解决这个问题？罗总找到了答案。\n“我们在2009年研发出了米重控制系统，很好解决了这个问题。”罗总说，这个系统开机即可获得产品米重数据，操作人员可以在米重控制系统调节牵引速度和挤出机速度。节约用料，提高效率。而且通过设定米重配方自动调控挤出机和牵引机速度，全程监控管材的米重，保持管材米重一直恒定，出现偏差立即报警，及时处理。“比如，一根管道标准是20公斤，如果没有检测系统，19.5公斤也算合格，但是海狮米重控制系统会检测到，发出不合格的警报。”罗总补充道。\n产品一出，便赢得了用户的青睐，这也是广州海狮的开山之作。"
+    }
+  },
+  "news-zh-postpone-2020": {
+    "id": "news-zh-postpone-2020",
+    "group": "news",
+    "lang": "zh",
+    "title": "关于“第三十四届中国国际塑料橡胶工业展览会 CHINAPLAS”延期举办及变更地点的通知",
+    "path": "/news/postpone-2020",
+    "cover": "/assets/news/expo-postpone-2021.jpg",
+    "values": {
+      "title": "关于“第三十四届中国国际塑料橡胶工业展览会 CHINAPLAS”延期举办及变更地点的通知",
+      "date": "2020-04",
+      "category": "exhibition",
+      "summary": "受疫情影响，第三十四届 CHINAPLAS 国际橡塑展延期举办并变更展出地点。",
+      "cover": "/assets/news/expo-postpone-2021.jpg",
+      "body": "自新冠肺炎疫情发生以来，大家都密切关注疫情发展，以及相关防控信息。目前，疫情在中国已基本受控，但海外态势仍然严峻。\n疫情现在全球大范围扩散蔓延，且面临高度不确定性。中国外防输入、内防反弹的疫情防控任务依然艰巨。 2020年4月6日，国务院制定了“关于进一步做好重点场所重点单位重点人群新冠肺炎疫情防控相关工作的通知”，通知指出，为有效防止聚集性疫情的发生，要进一步做好重点场所、重点单位、重点人群的疫情防控工作。\n该通知的“防控建议”部分明确指出各类展览及会展等暂不开展。 故此，已延期至2020年8月3日至6日在上海国家会展中心举办的“第三十四届CHINAPLAS”，将无法如期召开并将再度延期至2021年4月13日至16日举行，举办地点变更为深圳国际会展中心。"
+    }
+  },
+  "news-zh-expo-34": {
+    "id": "news-zh-expo-34",
+    "group": "news",
+    "lang": "zh",
+    "title": "第三十四届上海橡塑展预告",
+    "path": "/news/expo-34",
+    "cover": "/assets/news/expo-34-invite.jpg",
+    "values": {
+      "title": "第三十四届上海橡塑展预告",
+      "date": "2019-12-25",
+      "category": "exhibition",
+      "summary": "展位 6.1G25，上海国际会展中心。",
+      "cover": "/assets/news/expo-34-invite.jpg",
+      "body": "第三十四届中国橡塑展将于 2020 年 8 月 3–6 日在上海国际会展中心开展，欢迎光临海狮科技展位 6.1G25。"
+    }
+  },
+  "news-zh-annual-2019": {
+    "id": "news-zh-annual-2019",
+    "group": "news",
+    "lang": "zh",
+    "title": "恭贺 2019 年年会暨塑料管道行业交流会圆满成功",
+    "path": "/news/annual-2019",
+    "cover": "/assets/news/annual-2019.jpg",
+    "values": {
+      "title": "恭贺 2019 年年会暨塑料管道行业交流会圆满成功",
+      "date": "2019-11-20",
+      "category": "company",
+      "summary": "与塑料管道行业同仁交流一年来的工艺难点与测控实践。",
+      "cover": "/assets/news/annual-2019.jpg",
+      "body": "本次会议以“构建新格局 培育新动能 供应新时代”为主题，旨在推动塑料管道行业的高质量发展，进一步明确行业发展新格局的重要性，培育行业发展新动能的方法，完成新的使命，推动行业在新时代做出新的发展、新的贡献。"
+    }
+  },
+  "news-zh-expo-33": {
+    "id": "news-zh-expo-33",
+    "group": "news",
+    "lang": "zh",
+    "title": "第三十三届 CHINAPLAS 国际橡塑展",
+    "path": "/news/expo-33",
+    "cover": "/assets/news/expo-33-booth.jpg",
+    "values": {
+      "title": "第三十三届 CHINAPLAS 国际橡塑展",
+      "date": "2019-05-30",
+      "category": "exhibition",
+      "summary": "CHINAPLAS 伴随中国塑料及橡胶行业成长逾 33 年，是亚洲最具规模的橡塑业展会。",
+      "cover": "/assets/news/expo-33-booth.jpg",
+      "body": "CHINAPLAS 国际橡塑展伴随着中国塑料及橡胶行业成长逾33年，至今已发展成为亚洲最具规模之橡塑业展会，并对中国橡塑业的发展产生了积极的推动作用。目前，「CHINAPLAS 国际橡塑展」不单是亚洲最大型的塑料及橡胶业展览会，业内人士更公认其影响力仅次于全球第一大橡塑展的德国「K展」，成为橡塑业的世界第二大展会。"
+    }
+  },
+  "news-zh-expo-31": {
+    "id": "news-zh-expo-31",
+    "group": "news",
+    "lang": "zh",
+    "title": "广州海狮携多款产品惊艳亮相第三十一届中国国际塑料橡胶展",
+    "path": "/news/expo-31",
+    "cover": "/assets/news/chinaplas-31.jpg",
+    "values": {
+      "title": "广州海狮携多款产品惊艳亮相第三十一届中国国际塑料橡胶展",
+      "date": "2017-05-25",
+      "category": "exhibition",
+      "summary": "2017 年 5 月 16–19 日，第三十一届中国国际塑料橡胶工业展览会在广州·琶洲·中国进出口商品交易会展馆举行。本届展会云集全球 40 多个国家及地区的 3,300 多家展商，全方位展示新材料、新设备及新技术产品。",
+      "cover": "/assets/news/chinaplas-31.jpg",
+      "body": "2017年5月16-19日，第三十一届中国国际塑料橡胶工业展览会在广州•琶洲•中国进出口商品交易会展馆举行，本届展会云集全球40多个国家及地区的3,300多家展商，全方位展示新材料、新设备及新技术产品。"
+    }
+  },
+  "news-zh-hightech-2016": {
+    "id": "news-zh-hightech-2016",
+    "group": "news",
+    "lang": "zh",
+    "title": "热烈祝贺广州海狮荣获国家高新技术企业称号",
+    "path": "/news/hightech-2016",
+    "cover": "/assets/news/hightech-2016.jpg",
+    "values": {
+      "title": "热烈祝贺广州海狮荣获国家高新技术企业称号",
+      "date": "2016-12-23",
+      "category": "company",
+      "summary": "2016 年 12 月，广州海狮荣获「国家高新技术企业」荣誉称号。",
+      "cover": "/assets/news/hightech-2016.jpg",
+      "body": "广州海狮科技有限公司在2016年12月荣获“国家高新技术企业”荣誉称号，这是继今年以来广州海狮荣获“高新企业培育入库”、“科技创新小巨人”荣誉之后，国家有关部门又一次对我公司的高度肯定和认可。\n每项荣誉的获得，凝聚着公司每位同事一路走来的艰辛与付出，凝聚着你们对企业“创新发展、自主研发”的肯定与支持，凝聚着广大客户对我们的信赖与肯定，它必将激励着我们继续推动公司的技术研发，继续以“勇于创新、科技兴企”的战略思想来发展壮大我们的企业。"
+    }
+  },
+  "news-zh-gas-2016": {
+    "id": "news-zh-gas-2016",
+    "group": "news",
+    "lang": "zh",
+    "title": "广州海狮参与天津召开的中国城市燃气协会科学技术委员会",
+    "path": "/news/gas-2016",
+    "cover": "/assets/news/gas-2016.jpg",
+    "values": {
+      "title": "广州海狮参与天津召开的中国城市燃气协会科学技术委员会",
+      "date": "2016-11-01",
+      "category": "company",
+      "summary": "目前燃气行业在设计、施工、生产运行等方面的标准都在修订当中。为了让大家了解标准的编制思路、过程及内容，研究解决标准编制过程中发现的问题，提高标准之间的衔接度和协调度，中国城市燃气协会科技委在天津召开“中国城市燃气协会科学技术委员会”，广州海狮荣幸应邀其中。",
+      "cover": "/assets/news/gas-2016.jpg",
+      "body": "目前燃气行业在设计、施工、生产运行等方面的标准都在修订当中，为了让大家了解标准的编制思路、过程及内容，研究解决标准编制过程中发现的问题，提高标准之间的衔接度和协调度，中国城市燃气协会科技委联合住建部燃气标准化技术委员会、中国市政工程华北设计研究总院一起在天津参与“中国城市燃气协会科学技术委员会”，广州海狮荣幸也应邀其中。\n广州海狮科技将一如既往地以专业、专注、专心、专诚的企业精神，以真诚和信誉广交四海宾朋，竭诚把最好的产品和最完善的服务带给大家。"
+    }
+  },
+  "home-en": {
+    "id": "home-en",
+    "group": "home",
+    "lang": "en",
+    "title": "首页轮播、数据与行业应用",
+    "path": "/en/",
+    "cover": "/assets/home-banner/gravimetric-installation.webp"
+  },
+  "intro-en": {
+    "id": "intro-en",
+    "group": "intro",
+    "lang": "en",
+    "title": "企业介绍与价值观",
+    "path": "/en/about"
+  },
+  "cert-en": {
+    "id": "cert-en",
+    "group": "cert",
+    "lang": "en",
+    "title": "资质荣誉",
+    "path": "/en/about",
+    "cover": "/assets/certs/ip-01.jpg"
+  },
+  "product-en-pipe-cloud-monitoring": {
+    "id": "product-en-pipe-cloud-monitoring",
+    "group": "product",
+    "lang": "en",
+    "title": "管道 · Cloud-Based Extrusion Monitoring System",
+    "path": "/en/pipe/cloud-monitoring",
+    "cover": "/assets/products2/cloud-monitoring.jpg"
+  },
+  "product-en-pipe-gravimetric": {
+    "id": "product-en-pipe-gravimetric",
+    "group": "product",
+    "lang": "en",
+    "title": "管道 · Gravimetric Control System",
+    "path": "/en/pipe/gravimetric",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "product-en-pipe-intelligent-inspection": {
+    "id": "product-en-pipe-intelligent-inspection",
+    "group": "product",
+    "lang": "en",
+    "title": "管道 · Online Intelligent Pipe Inspection System",
+    "path": "/en/pipe/intelligent-inspection",
+    "cover": "/assets/2026/core/core-inspection.webp"
+  },
+  "product-en-pipe-masterbatch-weighing": {
+    "id": "product-en-pipe-masterbatch-weighing",
+    "group": "product",
+    "lang": "en",
+    "title": "管道 · Gravimetric Masterbatch Weighting Control System",
+    "path": "/en/pipe/masterbatch-weighing",
+    "cover": "/assets/2026/core/core-masterbatch-weighing.webp"
+  },
+  "product-en-pipe-masterbatch": {
+    "id": "product-en-pipe-masterbatch",
+    "group": "product",
+    "lang": "en",
+    "title": "管道 · Gravimetric Masterbatch Control System",
+    "path": "/en/pipe/masterbatch",
+    "cover": "/assets/2026/core/core-masterbatch.webp"
+  },
+  "product-en-pipe-multi-dosing": {
+    "id": "product-en-pipe-multi-dosing",
+    "group": "product",
+    "lang": "en",
+    "title": "管道 · Every channel feeds together and weighs on its own",
+    "path": "/en/pipe/multi-dosing",
+    "cover": "/assets/2026/core/core-multi-dosing.webp"
+  },
+  "product-en-pipe-quality-storage": {
+    "id": "product-en-pipe-quality-storage",
+    "group": "product",
+    "lang": "en",
+    "title": "管道 · Pipe Inbound Quality & Safety System",
+    "path": "/en/pipe/quality-storage",
+    "cover": "/assets/2026/core/core-quality-storage.webp"
+  },
+  "product-en-pipe-ultrasonic-big": {
+    "id": "product-en-pipe-ultrasonic-big",
+    "group": "product",
+    "lang": "en",
+    "title": "管道 · Ultrasonic Thickness Online (Big Pipe)",
+    "path": "/en/pipe/ultrasonic-big",
+    "cover": "/assets/2026/core/core-ultrasonic.webp"
+  },
+  "product-en-pipe-ultrasonic-small": {
+    "id": "product-en-pipe-ultrasonic-small",
+    "group": "product",
+    "lang": "en",
+    "title": "管道 · Ultrasonic Thickness Online (Small Tube)",
+    "path": "/en/pipe/ultrasonic-small",
+    "cover": "/assets/2026/core/core-ultrasonic-2.webp"
+  },
+  "product-en-cable-cloud-monitoring": {
+    "id": "product-en-cable-cloud-monitoring",
+    "group": "product",
+    "lang": "en",
+    "title": "线缆 · A dozen cable lines on one screen",
+    "path": "/en/cable/cloud-monitoring",
+    "cover": ""
+  },
+  "product-en-cable-gravimetric": {
+    "id": "product-en-cable-gravimetric",
+    "group": "product",
+    "lang": "en",
+    "title": "线缆 · What does a fraction of a millimetre of extra sheath cost in a year?",
+    "path": "/en/cable/gravimetric",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "product-en-cable-laser-caliper": {
+    "id": "product-en-cable-laser-caliper",
+    "group": "product",
+    "lang": "en",
+    "title": "线缆 · Diameter and ovality, measured on two axes without touching the product",
+    "path": "/en/cable/laser-caliper",
+    "cover": "/assets/2026/core/core-laser-gauge.webp"
+  },
+  "product-en-cable-masterbatch-weighing": {
+    "id": "product-en-cable-masterbatch-weighing",
+    "group": "product",
+    "lang": "en",
+    "title": "线缆 · Every dose of masterbatch is weighed, not estimated",
+    "path": "/en/cable/masterbatch-weighing",
+    "cover": "/assets/2026/core/core-masterbatch-weighing.webp"
+  },
+  "product-en-cable-masterbatch": {
+    "id": "product-en-cable-masterbatch",
+    "group": "product",
+    "lang": "en",
+    "title": "线缆 · Get the colour right without over-dosing",
+    "path": "/en/cable/masterbatch",
+    "cover": "/assets/2026/core/core-masterbatch.webp"
+  },
+  "product-en-cable-multi-dosing": {
+    "id": "product-en-cable-multi-dosing",
+    "group": "product",
+    "lang": "en",
+    "title": "线缆 · Every channel feeds together and weighs on its own",
+    "path": "/en/cable/multi-dosing",
+    "cover": "/assets/2026/core/core-multi-dosing.webp"
+  },
+  "product-en-cable-ultrasonic-small": {
+    "id": "product-en-cable-ultrasonic-small",
+    "group": "product",
+    "lang": "en",
+    "title": "线缆 · Φ2–50mm — sheath thickness without cutting a sample",
+    "path": "/en/cable/ultrasonic-small",
+    "cover": "/assets/2026/core/core-ultrasonic-2.webp"
+  },
+  "industry-en-industries-cable-sheathing": {
+    "id": "industry-en-industries-cable-sheathing",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · Cable sheathing",
+    "path": "/en/industries/cable-sheathing",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-corrugated-pipe": {
+    "id": "industry-en-industries-corrugated-pipe",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · Corrugated / wrap pipe",
+    "path": "/en/industries/corrugated-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-film": {
+    "id": "industry-en-industries-film",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · Blown & cast film",
+    "path": "/en/industries/film",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-masterbatch-compounds": {
+    "id": "industry-en-industries-masterbatch-compounds",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · Masterbatch & compounds",
+    "path": "/en/industries/masterbatch-compounds",
+    "cover": "/assets/2026/core/core-masterbatch.webp"
+  },
+  "industry-en-industries-medical-catheter": {
+    "id": "industry-en-industries-medical-catheter",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · Medical catheter",
+    "path": "/en/industries/medical-catheter",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-meltblown": {
+    "id": "industry-en-industries-meltblown",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · Meltblown nonwoven",
+    "path": "/en/industries/meltblown",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-pe-gas-pipe": {
+    "id": "industry-en-industries-pe-gas-pipe",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · PE gas pipe",
+    "path": "/en/industries/pe-gas-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-pe-water-pipe": {
+    "id": "industry-en-industries-pe-water-pipe",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · PE water pipe",
+    "path": "/en/industries/pe-water-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-plastic-piping": {
+    "id": "industry-en-industries-plastic-piping",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · Plastic piping",
+    "path": "/en/industries/plastic-piping",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-ppr-pipe": {
+    "id": "industry-en-industries-ppr-pipe",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · PPR pipe",
+    "path": "/en/industries/ppr-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-pvc-pipe": {
+    "id": "industry-en-industries-pvc-pipe",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · PVC pipe",
+    "path": "/en/industries/pvc-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-en-industries-sheet-board": {
+    "id": "industry-en-industries-sheet-board",
+    "group": "industry",
+    "lang": "en",
+    "title": "行业 · Sheet & board extrusion",
+    "path": "/en/industries/sheet-board",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "case-en-cases-gravimetric": {
+    "id": "case-en-cases-gravimetric",
+    "group": "case",
+    "lang": "en",
+    "title": "案例 · Gravimetric cases",
+    "path": "/en/cases/gravimetric",
+    "cover": "/assets/cases/triple-coextrusion-gravimetric-hd.jpg"
+  },
+  "case-en-cases-masterbatch": {
+    "id": "case-en-cases-masterbatch",
+    "group": "case",
+    "lang": "en",
+    "title": "案例 · Masterbatch cases",
+    "path": "/en/cases/masterbatch",
+    "cover": "/assets/cases/masterbatch-case-01-hd.jpg"
+  },
+  "case-en-cases-ultrasonic": {
+    "id": "case-en-cases-ultrasonic",
+    "group": "case",
+    "lang": "en",
+    "title": "案例 · Ultrasonic cases",
+    "path": "/en/cases/ultrasonic",
+    "cover": "/assets/cases/大超声波01.jpg"
+  },
+  "news-en-training-2026": {
+    "id": "news-en-training-2026",
+    "group": "news",
+    "lang": "en",
+    "title": "Sealion’s 2026 Spring product & technology training",
+    "path": "/en/news/training-2026",
+    "cover": "/assets/news/training-2026.jpg",
+    "values": {
+      "title": "Sealion’s 2026 Spring product & technology training",
+      "date": "2026-03-05",
+      "category": "company",
+      "summary": "Product and technology training for the sales and service teams, working through the principles, configuration and field problems of all eight systems.",
+      "cover": "/assets/news/training-2026.jpg",
+      "body": "A product and technology training for the sales and service teams, covering the principles, configuration and field issues of our eight systems."
+    }
+  },
+  "news-en-cny-2026": {
+    "id": "news-en-cny-2026",
+    "group": "news",
+    "lang": "en",
+    "title": "Spring Festival holiday notice",
+    "path": "/en/news/cny-2026",
+    "cover": "/assets/news/cny-2026.jpg",
+    "values": {
+      "title": "Spring Festival holiday notice",
+      "date": "2026-02-02",
+      "category": "company",
+      "summary": "As the Bingwu Year of the Horse approaches, Sealion Technology sends our warmest New Year wishes — happiness, good fortune and every success in the year ahead.",
+      "cover": "/assets/news/cny-2026.jpg",
+      "body": "As the Bingwu Year of the Horse approaches, Sealion Technology sends our warmest New Year wishes — happiness, good fortune and every success in the year ahead."
+    }
+  },
+  "news-en-expo-2026": {
+    "id": "news-en-expo-2026",
+    "group": "news",
+    "lang": "en",
+    "title": "Sealion at CHINAPLAS 2026",
+    "path": "/en/news/expo-2026",
+    "cover": "/assets/news/expo-2026.jpg",
+    "values": {
+      "title": "Sealion at CHINAPLAS 2026",
+      "date": "2026-01-04",
+      "category": "exhibition",
+      "summary": "The 38th CHINAPLAS, 21–24 April 2026, National Exhibition and Convention Center, Shanghai (Hongqiao).",
+      "cover": "/assets/news/expo-2026.jpg",
+      "body": "The 38th CHINAPLAS runs 21–24 April 2026 at NECC (Hongqiao), Shanghai. You are welcome at the Sealion booth."
+    }
+  },
+  "news-en-hightech-2025": {
+    "id": "news-en-hightech-2025",
+    "group": "news",
+    "lang": "en",
+    "title": "High-Tech Enterprise status renewed",
+    "path": "/en/news/hightech-2025",
+    "cover": "/assets/news/hightech-2025.jpg",
+    "values": {
+      "title": "High-Tech Enterprise status renewed",
+      "date": "2025-11-05",
+      "category": "company",
+      "summary": "The High-Tech Enterprise title is a higher starting point for us. We will keep earning customer satisfaction and industry recognition through sound design, precise manufacturing and attentive service.",
+      "cover": "/assets/news/hightech-2025.jpg",
+      "body": "Guangzhou Sea-lion Software Technology has passed its 4th High-Tech Enterprise certification — recognition of the company’s sustained innovation and core technical strength, and the result of three years of preparation.\nThe title is a higher starting point for us. We will keep earning customer satisfaction and industry recognition through sound design, precise manufacturing and attentive service."
+    }
+  },
+  "news-en-recruit-2025": {
+    "id": "news-en-recruit-2025",
+    "group": "news",
+    "lang": "en",
+    "title": "Sealion is hiring — join us",
+    "path": "/en/news/recruit-2025",
+    "cover": "/assets/news/recruit-2025.jpg",
+    "values": {
+      "title": "Sealion is hiring — join us",
+      "date": "2025-09-25",
+      "category": "company",
+      "summary": "Founded in 2008, Guangzhou Sea-lion Software Technology is a high-tech company built on technical innovation, focused on intelligent measurement and control systems for industrial extrusion. Our in-house capability spans hardware EDA design, DSP development, software and electrical control system design — from core algorithms through to complete machines.",
+      "cover": "/assets/news/recruit-2025.jpg",
+      "body": "Founded in 2008, Guangzhou Sea-lion Software Technology is a high-tech company built on technical innovation, focused on intelligent measurement and control systems for industrial extrusion.\nOur in-house capability spans hardware EDA design, DSP development, software and electrical control system design — from core algorithms through to complete machines.\nCore products include gravimetric control, ultrasonic online thickness measurement, gravimetric-masterbatch control, precision masterbatch feeders, pipe quality storage and online inspection systems."
+    }
+  },
+  "news-en-award-2025": {
+    "id": "news-en-award-2025",
+    "group": "news",
+    "lang": "en",
+    "title": "Ultrasonic Online Thickness System named a Guangdong Famous High-Tech Product",
+    "path": "/en/news/award-2025",
+    "cover": "/assets/news/award-2025.jpg",
+    "values": {
+      "title": "Ultrasonic Online Thickness System named a Guangdong Famous High-Tech Product",
+      "date": "2025-08-26",
+      "category": "company",
+      "summary": "The ultrasonic online measurement system won the title on the strength of its technology, stable performance and broad application — recognition of our work in precision measurement and control.",
+      "cover": "/assets/news/award-2025.jpg",
+      "body": "The ultrasonic online measurement system won the title on the strength of its technology, stable performance and broad application.\nIt is recognition both of the product’s technical content and of our long-term work in precision measurement and control."
+    }
+  },
+  "news-en-expo-2025": {
+    "id": "news-en-expo-2025",
+    "group": "news",
+    "lang": "en",
+    "title": "Sealion at CHINAPLAS 2025, Shenzhen",
+    "path": "/en/news/expo-2025",
+    "cover": "/assets/news/expo-2025.jpg",
+    "values": {
+      "title": "Sealion at CHINAPLAS 2025, Shenzhen",
+      "date": "2025-03-31",
+      "category": "exhibition",
+      "summary": "Booth 8P53, showing our latest in-house developed products and solutions.",
+      "cover": "/assets/news/expo-2025.jpg",
+      "body": "Booth 8P53, showing our latest in-house developed products and solutions."
+    }
+  },
+  "news-en-expo-2020": {
+    "id": "news-en-expo-2020",
+    "group": "news",
+    "lang": "en",
+    "title": "China International Plastics Exhibition 2020",
+    "path": "/en/news/expo-2020",
+    "cover": "/assets/news/expo-2020.jpg",
+    "values": {
+      "title": "China International Plastics Exhibition 2020",
+      "date": "2020-09-03",
+      "category": "exhibition",
+      "summary": "The 4th exhibition of new plastics materials, technology, equipment and products, with a smart-equipment zone.",
+      "cover": "/assets/news/expo-2020.jpg",
+      "body": "The 2020 China International Plastics Exhibition, with a dedicated smart-equipment zone."
+    }
+  },
+  "news-en-interview-2020": {
+    "id": "news-en-interview-2020",
+    "group": "news",
+    "lang": "en",
+    "title": "Modern Piping interviews Sealion general manager Mr. Luo Xiyang",
+    "path": "/en/news/interview-2020",
+    "cover": "/assets/news/interview-2020.jpg",
+    "values": {
+      "title": "Modern Piping interviews Sealion general manager Mr. Luo Xiyang",
+      "date": "2020-08",
+      "category": "company",
+      "summary": "As part of the \"Brand Interview\" series, Modern Piping's media centre visited member companies with the CAWA modern piping committee. On 24 July the writer met Mr. Luo Xiyang, general manager of Guangzhou Sea-lion Software Technology, to hear how gravimetric control and online inspection safeguard product quality in the piping industry.",
+      "cover": "/assets/news/interview-2020.jpg",
+      "body": "As part of its “Brand Interview” series, Modern Piping’s media centre visited member companies together with the CAWA modern piping committee secretariat.\nOn 24 July the writer met Mr. Luo Xiyang, general manager of Guangzhou Sea-lion Software Technology, to hear how gravimetric control and online inspection safeguard product quality in the piping industry."
+    }
+  },
+  "news-en-postpone-2020": {
+    "id": "news-en-postpone-2020",
+    "group": "news",
+    "lang": "en",
+    "title": "Notice: the 34th CHINAPLAS is postponed and relocated",
+    "path": "/en/news/postpone-2020",
+    "cover": "/assets/news/expo-postpone-2021.jpg",
+    "values": {
+      "title": "Notice: the 34th CHINAPLAS is postponed and relocated",
+      "date": "2020-04",
+      "category": "exhibition",
+      "summary": "Due to the pandemic, the 34th CHINAPLAS was postponed and moved to a different venue.",
+      "cover": "/assets/news/expo-postpone-2021.jpg",
+      "body": "With the pandemic largely under control in China but still uncertain overseas, the 34th CHINAPLAS was postponed again.\nIt was rescheduled to 13–16 April 2021 and moved to the Shenzhen International Convention & Exhibition Center."
+    }
+  },
+  "news-en-expo-34": {
+    "id": "news-en-expo-34",
+    "group": "news",
+    "lang": "en",
+    "title": "The 34th CHINAPLAS, Shanghai",
+    "path": "/en/news/expo-34",
+    "cover": "/assets/news/expo-34-invite.jpg",
+    "values": {
+      "title": "The 34th CHINAPLAS, Shanghai",
+      "date": "2019-12-25",
+      "category": "exhibition",
+      "summary": "Booth 6.1G25, Shanghai International Exhibition Centre.",
+      "cover": "/assets/news/expo-34-invite.jpg",
+      "body": "The 34th CHINAPLAS runs 3–6 August 2020 at the Shanghai exhibition centre. Sealion is at booth 6.1G25."
+    }
+  },
+  "news-en-annual-2019": {
+    "id": "news-en-annual-2019",
+    "group": "news",
+    "lang": "en",
+    "title": "The 2019 annual meeting and plastic pipe industry forum",
+    "path": "/en/news/annual-2019",
+    "cover": "/assets/news/annual-2019.jpg",
+    "values": {
+      "title": "The 2019 annual meeting and plastic pipe industry forum",
+      "date": "2019-11-20",
+      "category": "company",
+      "summary": "A year's worth of process problems and measurement practice, talked through with the plastic pipe industry.",
+      "cover": "/assets/news/annual-2019.jpg",
+      "body": "Themed “new structure, new momentum, new era of supply”, the meeting aimed at high-quality development of the plastic piping industry."
+    }
+  },
+  "news-en-expo-33": {
+    "id": "news-en-expo-33",
+    "group": "news",
+    "lang": "en",
+    "title": "The 33rd CHINAPLAS",
+    "path": "/en/news/expo-33",
+    "cover": "/assets/news/expo-33-booth.jpg",
+    "values": {
+      "title": "The 33rd CHINAPLAS",
+      "date": "2019-05-30",
+      "category": "exhibition",
+      "summary": "CHINAPLAS has grown alongside China's plastics and rubber industry for over 33 years, and is Asia's largest show of its kind.",
+      "cover": "/assets/news/expo-33-booth.jpg",
+      "body": "CHINAPLAS has grown with China’s plastics and rubber industry for over 33 years and is now Asia’s largest show of its kind.\nIt is widely regarded as second in influence only to Germany’s K show."
+    }
+  },
+  "news-en-expo-31": {
+    "id": "news-en-expo-31",
+    "group": "news",
+    "lang": "en",
+    "title": "Sealion shows its line-up at the 31st CHINAPLAS",
+    "path": "/en/news/expo-31",
+    "cover": "/assets/news/chinaplas-31.jpg",
+    "values": {
+      "title": "Sealion shows its line-up at the 31st CHINAPLAS",
+      "date": "2017-05-25",
+      "category": "exhibition",
+      "summary": "From 16–19 May 2017 the 31st China International Plastics & Rubber Industry Exhibition was held at the Canton Fair Complex, Pazhou, Guangzhou, gathering over 3,300 exhibitors from more than 40 countries and regions.",
+      "cover": "/assets/news/chinaplas-31.jpg",
+      "body": "From 16–19 May 2017 the 31st China International Plastics & Rubber Industry Exhibition was held at the Canton Fair Complex, Pazhou, Guangzhou, gathering over 3,300 exhibitors from more than 40 countries and regions."
+    }
+  },
+  "news-en-hightech-2016": {
+    "id": "news-en-hightech-2016",
+    "group": "news",
+    "lang": "en",
+    "title": "Sealion is awarded National High-Tech Enterprise status",
+    "path": "/en/news/hightech-2016",
+    "cover": "/assets/news/hightech-2016.jpg",
+    "values": {
+      "title": "Sealion is awarded National High-Tech Enterprise status",
+      "date": "2016-12-23",
+      "category": "company",
+      "summary": "In December 2016, Guangzhou Sealion was awarded the title of National High-Tech Enterprise.",
+      "cover": "/assets/news/hightech-2016.jpg",
+      "body": "In December 2016 Guangzhou Sealion received the National High-Tech Enterprise title, following the “high-tech incubation” and “technology innovation SME champion” recognitions earned earlier that year."
+    }
+  },
+  "news-en-gas-2016": {
+    "id": "news-en-gas-2016",
+    "group": "news",
+    "lang": "en",
+    "title": "Sealion joins the China Gas Association science & technology committee in Tianjin",
+    "path": "/en/news/gas-2016",
+    "cover": "/assets/news/gas-2016.jpg",
+    "values": {
+      "title": "Sealion joins the China Gas Association science & technology committee in Tianjin",
+      "date": "2016-11-01",
+      "category": "company",
+      "summary": "With gas-industry standards for design, installation and operation under revision, the association's committee met in Tianjin to explain the drafting approach and resolve issues raised during the process. Guangzhou Sealion was honoured to be invited.",
+      "cover": "/assets/news/gas-2016.jpg",
+      "body": "With gas-industry standards under revision, the association’s committee met in Tianjin to explain the drafting approach and resolve issues raised during the process. Guangzhou Sealion was honoured to be invited."
+    }
+  },
+  "home-ru": {
+    "id": "home-ru",
+    "group": "home",
+    "lang": "ru",
+    "title": "首页轮播、数据与行业应用",
+    "path": "/ru/",
+    "cover": "/assets/home-banner/gravimetric-installation.webp"
+  },
+  "intro-ru": {
+    "id": "intro-ru",
+    "group": "intro",
+    "lang": "ru",
+    "title": "企业介绍与价值观",
+    "path": "/ru/about"
+  },
+  "cert-ru": {
+    "id": "cert-ru",
+    "group": "cert",
+    "lang": "ru",
+    "title": "资质荣誉",
+    "path": "/ru/about",
+    "cover": "/assets/certs/ip-01.jpg"
+  },
+  "product-ru-pipe-cloud-monitoring": {
+    "id": "product-ru-pipe-cloud-monitoring",
+    "group": "product",
+    "lang": "ru",
+    "title": "管道 · Все линии — на одном экране",
+    "path": "/ru/pipe/cloud-monitoring",
+    "cover": ""
+  },
+  "product-ru-pipe-gravimetric": {
+    "id": "product-ru-pipe-gravimetric",
+    "group": "product",
+    "lang": "ru",
+    "title": "管道 · Каждый метр взвешен, а не оценён на глаз",
+    "path": "/ru/pipe/gravimetric",
+    "cover": "/assets/manual/gravimetric-structure.png"
+  },
+  "product-ru-pipe-intelligent-inspection": {
+    "id": "product-ru-pipe-intelligent-inspection",
+    "group": "product",
+    "lang": "ru",
+    "title": "管道 · Контроль качества прямо на линии",
+    "path": "/ru/pipe/intelligent-inspection",
+    "cover": ""
+  },
+  "product-ru-pipe-masterbatch-weighing": {
+    "id": "product-ru-pipe-masterbatch-weighing",
+    "group": "product",
+    "lang": "ru",
+    "title": "管道 · Каждая доза взвешена, а не рассчитана приблизительно",
+    "path": "/ru/pipe/masterbatch-weighing",
+    "cover": "/assets/2026/masterbatch/weighing-1.webp"
+  },
+  "product-ru-pipe-masterbatch": {
+    "id": "product-ru-pipe-masterbatch",
+    "group": "product",
+    "lang": "ru",
+    "title": "管道 · Цвет стабилен, суперконцентрат не перерасходуется",
+    "path": "/ru/pipe/masterbatch",
+    "cover": "/assets/2026/masterbatch/volumetric-1.webp"
+  },
+  "product-ru-pipe-quality-storage": {
+    "id": "product-ru-pipe-quality-storage",
+    "group": "product",
+    "lang": "ru",
+    "title": "管道 · Брак останавливается у ворот склада",
+    "path": "/ru/pipe/quality-storage",
+    "cover": "/assets/2026/quality-storage/site-1.webp"
+  },
+  "product-ru-pipe-ultrasonic-big": {
+    "id": "product-ru-pipe-ultrasonic-big",
+    "group": "product",
+    "lang": "ru",
+    "title": "管道 · Толщину стенки не нужно ждать до разреза",
+    "path": "/ru/pipe/ultrasonic-big",
+    "cover": "/assets/2026/ultrasonic/big-01.webp"
+  },
+  "product-ru-pipe-ultrasonic-small": {
+    "id": "product-ru-pipe-ultrasonic-small",
+    "group": "product",
+    "lang": "ru",
+    "title": "管道 · Φ2–50 мм: тонкостенные изделия под постоянным контролем",
+    "path": "/ru/pipe/ultrasonic-small",
+    "cover": "/assets/2026/ultrasonic/small-1.webp"
+  },
+  "product-ru-cable-cloud-monitoring": {
+    "id": "product-ru-cable-cloud-monitoring",
+    "group": "product",
+    "lang": "ru",
+    "title": "线缆 · Десяток кабельных линий на одном экране",
+    "path": "/ru/cable/cloud-monitoring",
+    "cover": ""
+  },
+  "product-ru-cable-gravimetric": {
+    "id": "product-ru-cable-gravimetric",
+    "group": "product",
+    "lang": "ru",
+    "title": "线缆 · Во сколько обходятся лишние десятые миллиметра на оболочке за год?",
+    "path": "/ru/cable/gravimetric",
+    "cover": "/assets/manual/gravimetric-structure.png"
+  },
+  "product-ru-cable-masterbatch-weighing": {
+    "id": "product-ru-cable-masterbatch-weighing",
+    "group": "product",
+    "lang": "ru",
+    "title": "线缆 · Каждая доза суперконцентрата взвешена",
+    "path": "/ru/cable/masterbatch-weighing",
+    "cover": "/assets/2026/masterbatch/weighing-1.webp"
+  },
+  "product-ru-cable-masterbatch": {
+    "id": "product-ru-cable-masterbatch",
+    "group": "product",
+    "lang": "ru",
+    "title": "线缆 · Точный цвет без перерасхода",
+    "path": "/ru/cable/masterbatch",
+    "cover": "/assets/2026/masterbatch/volumetric-1.webp"
+  },
+  "product-ru-cable-ultrasonic-small": {
+    "id": "product-ru-cable-ultrasonic-small",
+    "group": "product",
+    "lang": "ru",
+    "title": "线缆 · Φ2–50 мм: толщина оболочки без разреза",
+    "path": "/ru/cable/ultrasonic-small",
+    "cover": "/assets/2026/ultrasonic/small-1.webp"
+  },
+  "industry-ru-industries-cable-sheathing": {
+    "id": "industry-ru-industries-cable-sheathing",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Кабельные оболочки",
+    "path": "/ru/industries/cable-sheathing",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-corrugated-pipe": {
+    "id": "industry-ru-industries-corrugated-pipe",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Гофрированные и спиральновитые трубы",
+    "path": "/ru/industries/corrugated-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-film": {
+    "id": "industry-ru-industries-film",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Выдувные и каст-плёнки",
+    "path": "/ru/industries/film",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-masterbatch-compounds": {
+    "id": "industry-ru-industries-masterbatch-compounds",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Суперконцентраты и компаунды",
+    "path": "/ru/industries/masterbatch-compounds",
+    "cover": "/assets/2026/core/core-masterbatch.webp"
+  },
+  "industry-ru-industries-medical-catheter": {
+    "id": "industry-ru-industries-medical-catheter",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Медицинские катетеры",
+    "path": "/ru/industries/medical-catheter",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-meltblown": {
+    "id": "industry-ru-industries-meltblown",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Нетканые материалы мелтблаун",
+    "path": "/ru/industries/meltblown",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-pe-gas-pipe": {
+    "id": "industry-ru-industries-pe-gas-pipe",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Полиэтиленовые газовые трубы",
+    "path": "/ru/industries/pe-gas-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-pe-water-pipe": {
+    "id": "industry-ru-industries-pe-water-pipe",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Полиэтиленовые водопроводные трубы",
+    "path": "/ru/industries/pe-water-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-plastic-piping": {
+    "id": "industry-ru-industries-plastic-piping",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Пластиковые трубопроводы",
+    "path": "/ru/industries/plastic-piping",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-ppr-pipe": {
+    "id": "industry-ru-industries-ppr-pipe",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Полипропиленовые трубы PPR",
+    "path": "/ru/industries/ppr-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-pvc-pipe": {
+    "id": "industry-ru-industries-pvc-pipe",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Трубы ПВХ",
+    "path": "/ru/industries/pvc-pipe",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "industry-ru-industries-sheet-board": {
+    "id": "industry-ru-industries-sheet-board",
+    "group": "industry",
+    "lang": "ru",
+    "title": "行业 · Экструзия листов и плит",
+    "path": "/ru/industries/sheet-board",
+    "cover": "/assets/2026/core/core-gravimetric.webp"
+  },
+  "contact": {
+    "id": "contact",
+    "group": "contact",
+    "lang": "all",
+    "title": "联系方式与二维码",
+    "path": "/contact"
+  }
+}
