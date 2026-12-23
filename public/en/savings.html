@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-<script>document.documentElement.className+=" js";</script>
 <head>
 <!-- 本文件由 tools/build.py 从 src/ 生成，请勿直接编辑。
      改内容 → src/content/<语种>/...；改导航页脚 → src/site.json -->
@@ -21,10 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="The manual says gravimetric control saves 2%–5% of raw material. Three numbers will tell you what that is worth on your line in a year.">
 <link rel="icon" href="/assets/favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=5d537a4e"><link rel="stylesheet" href="/print.css?v=973d605f" media="print">
+<link rel="stylesheet" href="/style.css?v=fee805cc"><link rel="stylesheet" href="/print.css?v=973d605f" media="print">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.sealion-tech.com/en/"},{"@type":"ListItem","position":2,"name":"Savings calculator","item":"https://www.sealion-tech.com/en/savings"}]}</script>
 </head>
 <body class="">
@@ -167,44 +164,6 @@
       <p class="calc-note">Basis: Sealion Product Manual, Gravimetric Control System — Main function: "Solve the problem of meter weight deviation and waste material — can save 2%–5% raw material." This is arithmetic only; it excludes savings from start-up scrap, material changeover and screen-pack blockage. Real figures depend on your line — ask an engineer to run it properly.</p>
     </div>
   </section>
-  <script>
-  (function(){
-    var ids=['out','price','hours'];
-    var LIMIT={out:20000,price:200,hours:8760};   // sanity ceilings: warn, don't block
-    function raw(id){return document.getElementById('c-'+id).value.trim();}
-    function n(id){var v=parseFloat(raw(id));return isFinite(v)&&v>0?v:0;}
-    function state(){
-      var el=document.getElementById('c-state'); if(!el) return;
-      var empty=ids.filter(function(k){return raw(k)==='';});
-      var bad=ids.filter(function(k){var v=parseFloat(raw(k));
-        return raw(k)!=='' && (!isFinite(v)||v<=0);});
-      var over=ids.filter(function(k){return n(k)>LIMIT[k];});
-      var L={out:'Output',price:'Material price',hours:'Running hours per year'};
-      var msg='', cls='calc-state';
-      if(bad.length){msg='Enter a number greater than 0 for '+bad.map(function(k){return L[k]}).join(', ')+'.';cls+=' calc-state--warn';}
-      else if(empty.length){msg='Still missing: '+empty.map(function(k){return L[k]}).join(', ')+'.';}
-      else if(over.length){msg=over.map(function(k){return L[k]}).join(', ')+' looks outside the usual range \u2014 the result still uses the number you entered.';cls+=' calc-state--warn';}
-      else {msg='Estimated at 2% and 5%; main resin only, excluding installation, training and downtime.';}
-      el.textContent=msg; el.className=cls;
-    }
-    function fmt(x){return x>=10000?Math.round(x).toLocaleString():x.toFixed(0);}
-    function calc(){
-      var kg=n('out')*n('hours');           // kg per year
-      var cost=kg*n('price');
-      var lo=cost*0.02, hi=cost*0.05;
-      document.getElementById('c-lo').textContent=kg?fmt(lo):'\u2014';
-      document.getElementById('c-hi').textContent=kg?fmt(hi):'\u2014';
-      document.getElementById('c-lot').textContent=kg?(kg*0.02/1000).toFixed(1):'\u2014';
-      document.getElementById('c-hit').textContent=kg?(kg*0.05/1000).toFixed(1):'\u2014';
-      state();
-    }
-    ids.forEach(function(i){
-      var el=document.getElementById('c-'+i);
-      el.addEventListener('input',calc); el.addEventListener('change',calc);
-    });
-    calc();
-  })();
-  </script>
 
 <section data-reveal class="section prod-foot-cta on-dark">
   <div class="wrap center">
@@ -276,9 +235,9 @@
 </footer>
 
 <p class="print-stamp" data-print-stamp></p>
-<script src="/assets/motion.js?v=92adf298" defer></script>
-<script src="/assets/print.js?v=e1e15fdc" defer></script>
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
-<script src="/assets/nav.js?v=1bed07ca" defer></script>
+<script src="/assets/motion.js?v=f677d994" defer integrity="sha384-ru36tEPuO8k6KD2ovoHHFyvtQY8rVc8OZQ3aVZRa21aRgj57b2lgkFpyr1TOG3ur"></script>
+<script src="/assets/print.js?v=5b6c3ed8" defer integrity="sha384-m2XFszFpQ8DmzM/G0le9y3lSfrLn1f7yLt9ZUWxVmm40TB8RVELm2WBCiXQUbN0j"></script>
+<script src="/assets/nav.js?v=1bed07ca" defer integrity="sha384-s6PJsnmZ42suJXfc46vfXeK8Qr4gLH4N5ev8xmGcXZlPXxdAy+1vXGfNJ5+gW5a1"></script>
+<script src="/assets/savings.js?v=4ea7783b" defer integrity="sha384-qELspaRS5SRmhFIMX7pYYbBIwajlxOI55nG1WykvGr9GCKIogctTvhzP8Ts0jAeQ"></script>
 </body>
 </html>

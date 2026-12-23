@@ -8,7 +8,8 @@
  "type": "page",
  "backToTop": true,
  "js": [
-  "back-to-top"
+  "back-to-top",
+  "manual-reader"
  ]
 }
 ---
@@ -30,32 +31,3 @@
     <span class="rd-hint">← → 翻页</span>
   </div>
 </div>
-<script>
-(function(){
-  var TOTAL=14, cur=1;
-  var img=document.getElementById('rd-img'), lab=document.getElementById('rd-cur');
-  var range=document.querySelector('.rd-range');
-  function pad(n){return (n<10?'0':'')+n;}
-  function show(n){
-    cur=Math.min(TOTAL,Math.max(1,n));
-    img.src='/assets/manual/pages/p'+pad(cur-1)+'.jpg';
-    img.alt='手册跨页 '+cur;
-    lab.textContent=cur; range.value=cur;
-    var u=new URL(location); u.searchParams.set('p',cur); history.replaceState(null,'',u);
-    pre(cur+1); pre(cur-1);
-  }
-  function pre(n){ if(n<1||n>TOTAL) return; var i=new Image(); i.src='/assets/manual/pages/p'+pad(n-1)+'.jpg'; }
-  document.querySelector('.rd-prev').addEventListener('click',function(){show(cur-1);});
-  document.querySelector('.rd-next').addEventListener('click',function(){show(cur+1);});
-  range.addEventListener('input',function(){show(parseInt(this.value,10));});
-  document.addEventListener('keydown',function(e){
-    if(e.key==='ArrowLeft') show(cur-1);
-    if(e.key==='ArrowRight') show(cur+1);
-  });
-  Array.prototype.forEach.call(document.querySelectorAll('[data-go]'),function(b){
-    b.addEventListener('click',function(){show(parseInt(b.getAttribute('data-go'),10));});
-  });
-  var p=parseInt(new URL(location).searchParams.get('p')||'1',10);
-  show(isNaN(p)?1:p);
-})();
-</script>

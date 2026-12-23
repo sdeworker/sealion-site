@@ -1559,3 +1559,17 @@ h1,h2,h3,h4{text-wrap:balance}
    宁可末行短一点，也要和下面几段共一条右边缘。 */
 p.lead:has(~ p){text-wrap:pretty}
 p,.body-p{text-wrap:pretty}
+
+/* Static spacing, product backgrounds and contact QR images. */
+main .mt-14{margin-top:1.4rem}
+main .mt-15{margin-top:1.5rem}
+main .mt-16{margin-top:1.6rem}
+main .mt-20{margin-top:2rem}
+main .mt-25{margin-top:2.5rem}
+.pc-img--monitoring{--pc-bg:url('/assets/products2/cloud-monitoring.jpg')}
+.pc-img--storage{--pc-bg:url('/assets/2026/core/core-quality-storage.webp')}
+.pc-img--inspection{--pc-bg:url('/assets/2026/core/core-inspection.webp')}
+.cc-qr-grid{margin-top:clamp(1.5rem,3vw,2.5rem)}
+.cc-qr-grid .cc-body h2{margin-top:1rem}
+.cc-qr-grid img{display:block;width:100%;max-width:320px;aspect-ratio:1;object-fit:contain;border-radius:var(--radius);background:#fff}
+.cc-qr-grid .cc-qr-whatsapp{background:#151a1d}

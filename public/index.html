@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-<script>document.documentElement.className+=" js";</script>
 <head>
 <!-- 本文件由 tools/build.py 从 src/ 生成，请勿直接编辑。
      改内容 → src/content/<语种>/...；改导航页脚 → src/site.json -->
@@ -22,10 +21,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="广州海狮软件科技：为塑料挤出产线打造测量与控制系统——米重色母称重、超声波在线测厚、失重喂料、多组分混料、一出二控制、表面缺陷检测、云端远程监控。">
 <link rel="icon" href="/assets/favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=5d537a4e"><link rel="stylesheet" href="/print.css?v=973d605f" media="print">
+<link rel="stylesheet" href="/style.css?v=fee805cc"><link rel="stylesheet" href="/print.css?v=973d605f" media="print">
 <link rel="stylesheet" href="/home-banner.css?v=9e288c17">
 <link rel="stylesheet" href="/home-stats.css?v=f352bc2d">
 <link rel="stylesheet" href="/home-industry-overview.css?v=10b36c6e">
@@ -200,44 +197,6 @@
 
   <!-- TECH STRENGTH -->
 
-  <script>
-  (function(){
-    var ids=['out','price','hours'];
-    var LIMIT={out:20000,price:200,hours:8760};   // 明显越界的上限，用于提醒而非阻断
-    function raw(id){return document.getElementById('c-'+id).value.trim();}
-    function n(id){var v=parseFloat(raw(id));return isFinite(v)&&v>0?v:0;}
-    function state(){
-      var el=document.getElementById('c-state'); if(!el) return;
-      var empty=['out','price','hours'].filter(function(k){return raw(k)==='';});
-      var bad=['out','price','hours'].filter(function(k){var v=parseFloat(raw(k));
-        return raw(k)!=='' && (!isFinite(v)||v<=0);});
-      var over=['out','price','hours'].filter(function(k){return n(k)>LIMIT[k];});
-      var L={out:'挤出量',price:'原料单价',hours:'年运行小时'};
-      var msg='', cls='calc-state';
-      if(bad.length){msg='「'+bad.map(function(k){return L[k]}).join('、')+'」请填大于 0 的数字。';cls+=' calc-state--warn';}
-      else if(empty.length){msg='还差「'+empty.map(function(k){return L[k]}).join('、')+'」没填。';}
-      else if(over.length){msg='「'+over.map(function(k){return L[k]}).join('、')+'」看起来偏离常见区间，结果仍按你填的数字算。';cls+=' calc-state--warn';}
-      else {msg='按 2% 与 5% 两档估算；只算主料，不含安装、培训与停机损失。';}
-      el.textContent=msg; el.className=cls;
-    }
-    function fmt(x){return x>=10000?Math.round(x).toLocaleString():x.toFixed(0);}
-    function calc(){
-      var kg=n('out')*n('hours');           // kg per year
-      var cost=kg*n('price');
-      var lo=cost*0.02, hi=cost*0.05;
-      document.getElementById('c-lo').textContent=kg?fmt(lo):'—';
-      document.getElementById('c-hi').textContent=kg?fmt(hi):'—';
-      document.getElementById('c-lot').textContent=kg?(kg*0.02/1000).toFixed(1):'—';
-      document.getElementById('c-hit').textContent=kg?(kg*0.05/1000).toFixed(1):'—';
-      state();
-    }
-    ids.forEach(function(i){
-      var el=document.getElementById('c-'+i);
-      el.addEventListener('input',calc); el.addEventListener('change',calc);
-    });
-    calc();
-  })();
-  </script>
 
   <!-- PARTNERS -->
 
@@ -343,7 +302,7 @@
         </div>
       </a>
       <a class="pcard pcard--img" href="/pipe/quality-storage.html">
-        <div class="pc-img pc-img--fit" style="--pc-bg:url('/assets/2026/core/core-quality-storage.webp')"><img src="/assets/2026/core/core-quality-storage.webp" alt="管材质量安全入库系统" loading="lazy" width="1600" height="899"></div>
+        <div class="pc-img pc-img--fit pc-img--storage"><img src="/assets/2026/core/core-quality-storage.webp" alt="管材质量安全入库系统" loading="lazy" width="1600" height="899"></div>
         <div class="pc-body">
           <div class="pc-top"><span class="pc-idx">06</span><span class="pc-line"></span></div>
           <h3>管材质量安全入库系统</h3>
@@ -351,7 +310,7 @@
         </div>
       </a>
       <a class="pcard pcard--img" href="/pipe/intelligent-inspection.html">
-        <div class="pc-img pc-img--fit" style="--pc-bg:url('/assets/2026/core/core-inspection.webp')"><img src="/assets/2026/core/core-inspection.webp" alt="管材在线智能检测系统" loading="lazy" width="1600" height="1124"></div>
+        <div class="pc-img pc-img--fit pc-img--inspection"><img src="/assets/2026/core/core-inspection.webp" alt="管材在线智能检测系统" loading="lazy" width="1600" height="1124"></div>
         <div class="pc-body">
           <div class="pc-top"><span class="pc-idx">07</span><span class="pc-line"></span></div>
           <h3>管材在线智能检测系统</h3>
@@ -359,7 +318,7 @@
         </div>
       </a>
       <a class="pcard pcard--img" href="/pipe/cloud-monitoring.html">
-        <div class="pc-img pc-img--fit" style="--pc-bg:url('/assets/products2/cloud-monitoring.jpg')"><img src="/assets/products2/cloud-monitoring.jpg" alt="挤出云远程监控系统" loading="lazy" width="1063" height="895"></div>
+        <div class="pc-img pc-img--fit pc-img--monitoring"><img src="/assets/products2/cloud-monitoring.jpg" alt="挤出云远程监控系统" loading="lazy" width="1063" height="895"></div>
         <div class="pc-body">
           <div class="pc-top"><span class="pc-idx">08</span><span class="pc-line"></span></div>
           <h3>挤出云远程监控系统</h3>
@@ -459,13 +418,12 @@
   </svg>
 </button>
 <p class="print-stamp" data-print-stamp></p>
-<script src="/assets/motion.js?v=92adf298" defer></script>
-<script src="/assets/print.js?v=e1e15fdc" defer></script>
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
-<script src="/assets/nav.js?v=1bed07ca" defer></script>
-<script src="/assets/header-scroll.js?v=4c1f1762" defer></script>
-<script src="/assets/lightbox.js?v=f59dab8b" defer></script>
-<script src="/assets/back-to-top.js?v=6fe84c7e" defer></script>
-<script src="/assets/home-banner.js?v=d484283c" defer></script>
+<script src="/assets/motion.js?v=f677d994" defer integrity="sha384-ru36tEPuO8k6KD2ovoHHFyvtQY8rVc8OZQ3aVZRa21aRgj57b2lgkFpyr1TOG3ur"></script>
+<script src="/assets/print.js?v=5b6c3ed8" defer integrity="sha384-m2XFszFpQ8DmzM/G0le9y3lSfrLn1f7yLt9ZUWxVmm40TB8RVELm2WBCiXQUbN0j"></script>
+<script src="/assets/nav.js?v=1bed07ca" defer integrity="sha384-s6PJsnmZ42suJXfc46vfXeK8Qr4gLH4N5ev8xmGcXZlPXxdAy+1vXGfNJ5+gW5a1"></script>
+<script src="/assets/header-scroll.js?v=4c1f1762" defer integrity="sha384-jJlHuQ6Yc49bF1ktvYXzLRk2imvVyyfBKYHksBB2+kAExLIemwY693KRtNyYE5EQ"></script>
+<script src="/assets/lightbox.js?v=6dd1fa20" defer integrity="sha384-UhU2efZ3V9NbkYIgPOiMIW35ZMNrNSTqwCtbRKSxdLZWafbleA5NtTWebOr71+4h"></script>
+<script src="/assets/back-to-top.js?v=6fe84c7e" defer integrity="sha384-rxy0XqT++ce1v+nGG5ICad8oHrizVR3RtpI6vauFscNkRA276E5euwu7tAppBbv4"></script>
+<script src="/assets/home-banner.js?v=d484283c" defer integrity="sha384-yIyeFjbN5fVom0nZcEeQow2m8aNxpQLMg88RmkqC4++H4lKQ0Co7iNGl5+M2YI1E"></script>
 </body>
 </html>

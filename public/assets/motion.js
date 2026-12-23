@@ -3,6 +3,9 @@
    全部尊重 prefers-reduced-motion：偏好减弱动画时，各自退回静态终值，
    而不是"没有动画也没有内容"。 */
 (function () {
+  document.documentElement.classList.add('js');
+  var year = document.getElementById('yr');
+  if (year) year.textContent = new Date().getFullYear();
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- 1. 滚动揭示：区块进入视口时轻微上浮淡入 ---------- */

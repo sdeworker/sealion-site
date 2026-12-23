@@ -1,0 +1,27 @@
+# Exclude private files even if accidentally copied into the static directory.
+.env*
+.dev.vars*
+.git/
+.wrangler/
+.npmrc
+.netrc
+.DS_Store
+node_modules/
+*.key
+*.pem
+*.p12
+*.pfx
+*.log
+*.sql
+*.sqlite*
+*.db
+*.bak
+*.old
+*.map
+*.tmp
+*.swp
+*~
+credentials*.json
+secrets*.json
+# Retired chat widget. No chat backend is deployed.
+/assets/app.js

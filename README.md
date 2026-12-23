@@ -11,7 +11,21 @@ wrangler.jsonc       Cloudflare Workers 配置（静态资产目录 = ./public�
 
 - push → main → Cloudflare 自动构建 → https://www.sealion-tech.com
 - **Cloudflare 构建命令必须留空**（加了会挂）
-- 推送凭证：Fine-grained PAT，**不在仓库内**。由仓库所有者（sdeworker@gmail.com）通过安全渠道提供，写进本地 git remote 或环境变量，切勿提交进仓库（仓库为 Public，GitHub Push Protection 会拦截明文令牌）。
+- 使用最小权限的推送凭证，通过系统凭证管理器或临时授权传递。请勿将令牌写入 Git 远程地址、代码、文档或日志。
+
+## 发布安全
+
+只发布 `public/`。将密钥、配置和备份保存在站点目录之外。`public/.assetsignore` 会额外排除这些文件和停用的聊天脚本。网站通过 `public/_headers` 限制资源来源、站外嵌入和浏览器权限。首次启用的 HSTS 有效期为 30 天，只作用于访问过的主机。
+
+可执行脚本放入 `public/assets/`，在页面元数据的 `js` 数组中填写文件名（省略扩展名）。样式写在站内 CSS 文件中。修改脚本后运行生成器，更新所有引用该脚本的页面和 SHA-384 完整性校验值，一起提交。部署后端若要在页面上增加联网功能，请先核对内容安全策略允许的来源。
+
+在仓库根目录执行以下命令，检查三种语言的生成页面、资源引用和安全配置。
+
+```bash
+python3 tools/build.py
+python3 tools/check.py --quick
+python3 -m unittest discover -s tests
+```
 
 ## 结构
 

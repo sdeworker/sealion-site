@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-<script>document.documentElement.className+=" js";</script>
 <head>
 <!-- 本文件由 tools/build.py 从 src/ 生成，请勿直接编辑。
      改内容 → src/content/<语种>/...；改导航页脚 → src/site.json -->
@@ -21,10 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="按原版排版翻页阅读海狮科技产品手册，14 个跨页。">
 <link rel="icon" href="/assets/favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=5d537a4e"><link rel="stylesheet" href="/print.css?v=973d605f" media="print">
+<link rel="stylesheet" href="/style.css?v=fee805cc"><link rel="stylesheet" href="/print.css?v=973d605f" media="print">
 <link rel="stylesheet" href="/product.css?v=023e555d">
 <link rel="stylesheet" href="/manual.css?v=8b51f0a1">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://www.sealion-tech.com/"},{"@type":"ListItem","position":2,"name":"产品手册","item":"https://www.sealion-tech.com/manual"},{"@type":"ListItem","position":3,"name":"翻页阅读","item":"https://www.sealion-tech.com/manual/reader"}]}</script>
@@ -145,35 +142,6 @@
     <span class="rd-hint">← → 翻页</span>
   </div>
 </div>
-<script>
-(function(){
-  var TOTAL=14, cur=1;
-  var img=document.getElementById('rd-img'), lab=document.getElementById('rd-cur');
-  var range=document.querySelector('.rd-range');
-  function pad(n){return (n<10?'0':'')+n;}
-  function show(n){
-    cur=Math.min(TOTAL,Math.max(1,n));
-    img.src='/assets/manual/pages/p'+pad(cur-1)+'.jpg';
-    img.alt='手册跨页 '+cur;
-    lab.textContent=cur; range.value=cur;
-    var u=new URL(location); u.searchParams.set('p',cur); history.replaceState(null,'',u);
-    pre(cur+1); pre(cur-1);
-  }
-  function pre(n){ if(n<1||n>TOTAL) return; var i=new Image(); i.src='/assets/manual/pages/p'+pad(n-1)+'.jpg'; }
-  document.querySelector('.rd-prev').addEventListener('click',function(){show(cur-1);});
-  document.querySelector('.rd-next').addEventListener('click',function(){show(cur+1);});
-  range.addEventListener('input',function(){show(parseInt(this.value,10));});
-  document.addEventListener('keydown',function(e){
-    if(e.key==='ArrowLeft') show(cur-1);
-    if(e.key==='ArrowRight') show(cur+1);
-  });
-  Array.prototype.forEach.call(document.querySelectorAll('[data-go]'),function(b){
-    b.addEventListener('click',function(){show(parseInt(b.getAttribute('data-go'),10));});
-  });
-  var p=parseInt(new URL(location).searchParams.get('p')||'1',10);
-  show(isNaN(p)?1:p);
-})();
-</script>
 
 
 </main>
@@ -237,10 +205,10 @@
   </svg>
 </button>
 <p class="print-stamp" data-print-stamp></p>
-<script src="/assets/motion.js?v=92adf298" defer></script>
-<script src="/assets/print.js?v=e1e15fdc" defer></script>
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
-<script src="/assets/nav.js?v=1bed07ca" defer></script>
-<script src="/assets/back-to-top.js?v=6fe84c7e" defer></script>
+<script src="/assets/motion.js?v=f677d994" defer integrity="sha384-ru36tEPuO8k6KD2ovoHHFyvtQY8rVc8OZQ3aVZRa21aRgj57b2lgkFpyr1TOG3ur"></script>
+<script src="/assets/print.js?v=5b6c3ed8" defer integrity="sha384-m2XFszFpQ8DmzM/G0le9y3lSfrLn1f7yLt9ZUWxVmm40TB8RVELm2WBCiXQUbN0j"></script>
+<script src="/assets/nav.js?v=1bed07ca" defer integrity="sha384-s6PJsnmZ42suJXfc46vfXeK8Qr4gLH4N5ev8xmGcXZlPXxdAy+1vXGfNJ5+gW5a1"></script>
+<script src="/assets/back-to-top.js?v=6fe84c7e" defer integrity="sha384-rxy0XqT++ce1v+nGG5ICad8oHrizVR3RtpI6vauFscNkRA276E5euwu7tAppBbv4"></script>
+<script src="/assets/manual-reader.js?v=86c0538d" defer integrity="sha384-OIgfNwLzWrc97HXeow3lVrt42tnCyjpZL4mR3hVCj3wfFQ8TXQsOIXXjYmWc3g19"></script>
 </body>
 </html>

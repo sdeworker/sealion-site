@@ -1,0 +1,9 @@
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+background:linear-gradient(180deg,#0A1520,#16293B);color:#D6E2EC;text-align:center;
+font-family:"Noto Sans SC",sans-serif}
+h1{font-family:"Barlow Semi Condensed",sans-serif;font-size:96px;margin:0;color:#FFB020;font-weight:600}
+p{color:#8FA2B3;margin:12px 0 28px}
+a{display:inline-block;padding:11px 22px;background:#0061BC;color:#fff;text-decoration:none;border-radius:6px;margin:5px 4px;font-size:14px}
+a.ghost{background:transparent;border:1px solid #3A5468;color:#B9CBDA}
+.sub{color:#6E8398;font-size:13px;margin-top:26px;line-height:1.9}
+small{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:#5E7285}

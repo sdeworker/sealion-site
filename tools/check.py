@@ -10,6 +10,7 @@
 这些规则多数是踩过坑之后加的，注释里写了缘由。
 """
 import glob, json, os, re, subprocess, sys
+from site_policy import check_public
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -346,6 +347,10 @@ def check_h1():
             fail("结构", f"{f} 没有 h1")
 
 
+def check_security():
+    check_public("public", lambda reason: fail("安全", reason))
+
+
 def main():
     print("发布前自检 —— public/ 共", len(PAGES), "页\n")
     checks = [
@@ -355,6 +360,7 @@ def main():
         ("三语一致性", check_i18n), ("SEO 资产", check_seo),
         ("图片属性", check_images), ("部署体积", check_size),
         ("脚本钩子", check_js_hooks),
+        ("发布目录与页面安全", check_security),
         ("页面结构", check_h1),
     ]
     if not QUICK:

@@ -4,7 +4,7 @@
   if (!el) return;
   function stamp() {
     var d = new Date();
-    el.textContent = location.href + '　·　' + d.getFullYear() + '-' +
+    el.textContent = location.origin + location.pathname + '　·　' + d.getFullYear() + '-' +
       String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
   stamp();

@@ -1,2 +1,17 @@
 build_test/
 node_modules/
+.wrangler/
+__pycache__/
+.env*
+.dev.vars*
+.netrc
+*.key
+*.pem
+*.p12
+*.pfx
+*.bak
+*.sql
+*.sqlite*
+*.log
+credentials*.json
+secrets*.json

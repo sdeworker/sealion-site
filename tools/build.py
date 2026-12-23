@@ -11,7 +11,9 @@
   · 某语种缺页则该页不生成，hreflang 只列真实存在的语种
   · 输出仍是纯静态 HTML，Cloudflare 部署方式不变
 """
-import glob, json, os, re, shutil, subprocess, sys, html as H
+import base64, glob, hashlib, json, os, re, shutil, subprocess, sys, html as H
+from functools import lru_cache
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -66,10 +68,16 @@ def git_date(path):
 
 
 
+def local_path(href):
+    """Navigation and breadcrumb metadata only refer to paths on this site."""
+    if not href.startswith("/") or href.startswith("//") or re.search(r'[\x00-\x20\\"<>]', href):
+        raise ValueError(f"Invalid site path: {href!r}")
+    return href
+
+
 def localize(href, lang):
     """把站内绝对路径按语种加前缀：/pipe/ → /en/pipe/；/#apply → /en/#apply"""
-    if not href.startswith("/"):
-        return href
+    local_path(href)
     root = SITE["langRoot"][lang]          # "/" | "/en/" | "/ru/"
     return root + href[1:]                 # 保证只有一个斜杠
 
@@ -94,13 +102,13 @@ _ASSET_HASH = {}
 def ver(path):
     """给样式/脚本加内容指纹：/style.css → /style.css?v=ab12cd34
        内容一变指纹就变，浏览器立刻取新版；不变则可长期缓存"""
-    import hashlib
     if path not in _ASSET_HASH:
         fp = "public" + path
         try:
             data = open(fp, "rb").read()
             if os.path.splitext(path)[1].lower() in {".css", ".js", ".json", ".html", ".xml"}:
                 data = data.replace(b"\r\n", b"\n")
+            # Short cache key only. Script integrity is checked separately with SHA-384.
             h = hashlib.md5(data).hexdigest()[:8]
         except OSError:
             h = ""
@@ -108,9 +116,23 @@ def ver(path):
     return _ASSET_HASH[path]
 
 
+def asset_name(name):
+    if not re.fullmatch(r"[a-z0-9_-]+", name):
+        raise ValueError(f"Invalid local asset name: {name!r}")
+    return name
+
+
+@lru_cache(maxsize=None)
+def script_tag(name):
+    path = "/assets/" + asset_name(name) + ".js"
+    digest = hashlib.sha384(Path("public" + path).read_bytes()).digest()
+    sri = base64.b64encode(digest).decode("ascii")
+    return f'<script src="{ver(path)}" defer integrity="sha384-{sri}"></script>'
+
+
 # ---------- 外壳 ----------
 def render_head(lang, rel, meta, alts):
-    u = page_url(lang, rel)
+    u = H.escape(page_url(lang, rel))
     title = meta.get("title", "")
     desc = meta.get("description", "")
     o = [f'<meta charset="utf-8">',
@@ -120,30 +142,29 @@ def render_head(lang, rel, meta, alts):
         o.append(f'<meta name="description" content="{H.escape(desc, quote=True)}">')
     o.append(f'<link rel="canonical" href="{u}">')
     for l2 in alts:
-        o.append(f'<link rel="alternate" hreflang="{SITE["hreflang"][l2]}" href="{page_url(l2, rel)}">')
+        o.append(f'<link rel="alternate" hreflang="{SITE["hreflang"][l2]}" href="{H.escape(page_url(l2, rel))}">')
     if "zh" in alts:
-        o.append(f'<link rel="alternate" hreflang="x-default" href="{page_url("zh", rel)}">')
+        o.append(f'<link rel="alternate" hreflang="x-default" href="{H.escape(page_url("zh", rel))}">')
     # Open Graph
     o += [f'<meta property="og:type" content="website">',
           f'<meta property="og:title" content="{H.escape(title, quote=True)}">',
           f'<meta property="og:url" content="{u}">',
-          f'<meta property="og:image" content="{BASE}{SITE["ogImage"]}">',
+          f'<meta property="og:image" content="{H.escape(BASE + local_path(SITE["ogImage"]))}">',
           f'<meta property="og:site_name" content="{H.escape(t(SITE["brand"], lang))}">',
           f'<meta property="og:locale" content="{SITE["ogLocale"][lang]}">',
           '<meta name="twitter:card" content="summary_large_image">']
     if desc:
         o.append(f'<meta property="og:description" content="{H.escape(desc, quote=True)}">')
     o.append('<link rel="icon" href="/assets/favicon.ico">')
-    o.append('<link rel="preconnect" href="https://fonts.googleapis.com">')
-    o.append('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>')
     o.append('<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">')
     o.append(f'<link rel="stylesheet" href="{ver("/style.css")}">'
              f'<link rel="stylesheet" href="{ver("/print.css")}" media="print">')
     for c in meta.get("css", []):
-        o.append(f'<link rel="stylesheet" href="{ver("/" + c + ".css")}">')
+        o.append(f'<link rel="stylesheet" href="{ver("/" + asset_name(c) + ".css")}">')
     for block in json_ld(lang, rel, meta):
-        o.append('<script type="application/ld+json">' +
-                 json.dumps(block, ensure_ascii=False, separators=(",", ":")) + "</script>")
+        # Keep structured data inside its script element, including text containing "<".
+        data = json.dumps(block, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+        o.append('<script type="application/ld+json">' + data + "</script>")
     return "\n".join(o)
 
 
@@ -238,10 +259,10 @@ def crumb_for(rel, lang, meta):
         label = meta["crumb"]
         pa = meta.get("parent")
         if pa:
-            href = pa["href"]
+            href = local_path(pa["href"])
             if lang != "zh" and not href.startswith(f"/{lang}/"):
                 href = f"/{lang}" + href
-            parent = (href, pa["label"])
+            parent = (H.escape(href), pa["label"])
         mid = f'<a href="{parent[0]}">{H.escape(parent[1])}</a> / ' if parent else ""
         return (f'<nav class="crumb wrap"><a href="{root}">{H.escape(home)}</a> / '
                 f'{mid}<span>{H.escape(label)}</span></nav>')
@@ -400,7 +421,7 @@ def render_header(lang, rel, alts, avail):
         url = page_url(l2, rel)[len(BASE):]
         mark = ' aria-current="true"' if l2 == lang else ""
         lang_items.append(
-            f'          <a href="{url}" hreflang="{SITE["hreflang"][l2]}"{mark}>'
+            f'          <a href="{H.escape(url)}" hreflang="{SITE["hreflang"][l2]}"{mark}>'
             f'{H.escape(SITE["langName"][l2])}</a>')
     switch = (
         '      <div class="nav-drop nav-lang">\n'
@@ -415,7 +436,7 @@ def render_header(lang, rel, alts, avail):
     <div class="wrap topbar-in">
       <span class="welcome">{H.escape(t(SITE["ui"]["welcome"], lang))}</span>
       <div class="topbar-right">
-        <a class="hotline" href="{SITE["hotlineHref"]}"><span class="dot"></span>{H.escape(t(SITE["ui"]["hotlineLabel"], lang))}：{SITE["hotline"]}</a>
+        <a class="hotline" href="{H.escape(SITE["hotlineHref"])}"><span class="dot"></span>{H.escape(t(SITE["ui"]["hotlineLabel"], lang))}：{H.escape(SITE["hotline"])}</a>
       </div>
     </div>
   </div>
@@ -468,26 +489,27 @@ def render_footer(lang, avail):
 
     contact_href = localize("/contact.html", lang) if exists_for("/contact.html", lang, avail) else SITE["hotlineHref"]
     addr = t(SITE.get("address", {"zh": "", "en": "", "ru": ""}), lang)
+    email = H.escape(SITE.get("email", "2428582102@qq.com"))
     return f'''<footer class="site-footer">
   <div class="foot-cta">
     <div class="wrap foot-cta-in">
       <p>{H.escape(L[0])}<br>{H.escape(L[1])}</p>
-      <a class="btn btn--primary" href="{contact_href}">{H.escape(L[2])}</a>
+      <a class="btn btn--primary" href="{H.escape(contact_href)}">{H.escape(L[2])}</a>
     </div>
   </div>
   <div class="wrap foot-cols">
 {chr(10).join(cols)}
         <div class="fcol fcol--contact">
           <h4>{H.escape(L[2])}</h4>
-          <a href="{SITE["hotlineHref"]}">{SITE["hotline"]}</a>
-          <a href="mailto:{SITE.get("email", "2428582102@qq.com")}">{SITE.get("email", "2428582102@qq.com")}</a>
+          <a href="{H.escape(SITE["hotlineHref"])}">{H.escape(SITE["hotline"])}</a>
+          <a href="mailto:{email}">{email}</a>
           {'<span class="fc-addr">' + H.escape(addr) + '</span>' if addr else ''}
         </div>
   </div>
   <div class="foot-btm">
     <div class="wrap foot-btm-in">
       <span>© <span id="yr"></span> {H.escape(t(SITE["legalName"], lang))}</span>
-      <span class="fb-icp">{SITE.get("icp", "")}</span>
+      <span class="fb-icp">{H.escape(SITE.get("icp", ""))}</span>
     </div>
   </div>
 </footer>'''
@@ -505,15 +527,10 @@ def render_page(lang, rel, meta, body, alts, avail):
     crumb = "" if ('class="crumb"' in body or 'sec-banner' in body) else crumb_for(rel, lang, meta)
     updown = news_updown(rel, lang) if "news/" in ("/" + rel) and rel.count("news/") else ""
     updown = updown or ""   # 页尾「本栏目」撤掉——它把导航里的东西又列一遍，反而分散重点
-    tail = [print_stamp,
-            f'<script src="{ver("/assets/motion.js")}" defer></script>',
-            f'<script src="{ver("/assets/print.js")}" defer></script>',
-            '<script>document.getElementById(\'yr\').textContent=new Date().getFullYear();</script>',
-            f'<script src="{ver("/assets/nav.js")}" defer></script>']
+    tail = [print_stamp, script_tag("motion"), script_tag("print"), script_tag("nav")]
     if meta.get("type") == "home":
-        tail.append(f'<script src="{ver("/assets/header-scroll.js")}" defer></script>')
-    for j in meta.get("js", []):
-        tail.append(f'<script src="{ver("/assets/" + j + ".js")}" defer></script>')
+        tail.append(script_tag("header-scroll"))
+    tail.extend(script_tag(j) for j in meta.get("js", []))
     btt = ""
     if meta.get("backToTop"):
         lbl = H.escape(t(SITE["ui"]["backToTop"], lang), quote=True)
@@ -523,7 +540,6 @@ def render_page(lang, rel, meta, body, alts, avail):
                f'  </svg>\n</button>')
     return f'''<!DOCTYPE html>
 <html lang="{SITE["htmlLang"][lang]}">
-<script>document.documentElement.className+=" js";</script>
 <head>
 {WARN}{head}
 </head>

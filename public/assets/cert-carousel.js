@@ -110,10 +110,16 @@
     moveTo(page + (event.key === "ArrowRight" ? 1 : -1), true);
   });
 
-  track.addEventListener("scroll", () => {
-    window.clearTimeout(scrollTimer);
-    scrollTimer = window.setTimeout(synchronizePage, 150);
-  }, {passive: true});
+  // Keep the requested page while the track animates. Reading an intermediate
+  // scroll position can otherwise send a quick reverse keystroke to the last page.
+  if ("onscrollend" in track) {
+    track.addEventListener("scrollend", synchronizePage);
+  } else {
+    track.addEventListener("scroll", () => {
+      window.clearTimeout(scrollTimer);
+      scrollTimer = window.setTimeout(synchronizePage, 300);
+    }, {passive: true});
+  }
   track.addEventListener("pointerdown", (event) => {
     if (event.pointerType === "touch") {
       autoplay = false;

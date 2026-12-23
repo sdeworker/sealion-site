@@ -5,15 +5,27 @@
 
   var overlay = document.createElement('div');
   overlay.className = 'lb-overlay';
-  overlay.innerHTML =
-    '<button class="lb-close" aria-label="关闭">&times;</button>' +
-    '<button class="lb-prev" aria-label="上一张">&lsaquo;</button>' +
-    '<img class="lb-img" alt="">' +
-    '<button class="lb-next" aria-label="下一张">&rsaquo;</button>';
+  function button(name, label, symbol) {
+    var element = document.createElement('button');
+    element.type = 'button';
+    element.className = name;
+    element.setAttribute('aria-label', label);
+    element.textContent = symbol;
+    overlay.appendChild(element);
+  }
+  var lang = document.documentElement.lang.split('-')[0];
+  var labels = lang === 'en' ? ['Close', 'Previous', 'Next'] :
+    lang === 'ru' ? ['Закрыть', 'Назад', 'Вперёд'] : ['关闭', '上一张', '下一张'];
+  button('lb-close', labels[0], '×');
+  button('lb-prev', labels[1], '‹');
+  var imgEl = document.createElement('img');
+  imgEl.className = 'lb-img';
+  imgEl.alt = '';
+  overlay.appendChild(imgEl);
+  button('lb-next', labels[2], '›');
   document.body.appendChild(overlay);
 
-  var imgEl = overlay.querySelector('.lb-img');
-  var groups = {};
+  var groups = Object.create(null);
   Array.prototype.forEach.call(triggers, function (t) {
     var g = t.getAttribute('data-lightbox');
     (groups[g] = groups[g] || []).push(t);

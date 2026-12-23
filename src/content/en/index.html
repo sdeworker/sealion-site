@@ -82,27 +82,6 @@
 
   <!-- CALC -->
 
-  <script>
-  (function(){
-    var ids=['out','price','hours'];
-    function n(id){var v=parseFloat(document.getElementById('c-'+id).value);return isFinite(v)&&v>0?v:0;}
-    function fmt(x){return x>=10000?Math.round(x).toLocaleString():x.toFixed(0);}
-    function calc(){
-      var kg=n('out')*n('hours');           // kg per year
-      var cost=kg*n('price');
-      var lo=cost*0.02, hi=cost*0.05;
-      document.getElementById('c-lo').textContent=kg?fmt(lo):'—';
-      document.getElementById('c-hi').textContent=kg?fmt(hi):'—';
-      document.getElementById('c-lot').textContent=kg?(kg*0.02/1000).toFixed(1):'—';
-      document.getElementById('c-hit').textContent=kg?(kg*0.05/1000).toFixed(1):'—';
-    }
-    ids.forEach(function(i){
-      var el=document.getElementById('c-'+i);
-      el.addEventListener('input',calc); el.addEventListener('change',calc);
-    });
-    calc();
-  })();
-  </script>
 
   <!-- CASES -->
 
@@ -206,7 +185,7 @@
         </div>
       </a>
       <a class="pcard pcard--img" href="/en/pipe/quality-storage.html">
-        <div class="pc-img pc-img--fit" style="--pc-bg:url('/assets/2026/core/core-quality-storage.webp')"><img src="/assets/2026/core/core-quality-storage.webp" alt="Inbound QC" loading="lazy" width="1600" height="899"></div>
+        <div class="pc-img pc-img--fit pc-img--storage"><img src="/assets/2026/core/core-quality-storage.webp" alt="Inbound QC" loading="lazy" width="1600" height="899"></div>
         <div class="pc-body">
           <div class="pc-top"><span class="pc-idx">06</span><span class="pc-line"></span></div>
           <h3>Pipe Inbound Quality & Safety System</h3>
@@ -214,7 +193,7 @@
         </div>
       </a>
       <a class="pcard pcard--img" href="/en/pipe/intelligent-inspection.html">
-        <div class="pc-img pc-img--fit" style="--pc-bg:url('/assets/2026/core/core-inspection.webp')"><img src="/assets/2026/core/core-inspection.webp" alt="Inspection" loading="lazy" width="1600" height="1124"></div>
+        <div class="pc-img pc-img--fit pc-img--inspection"><img src="/assets/2026/core/core-inspection.webp" alt="Inspection" loading="lazy" width="1600" height="1124"></div>
         <div class="pc-body">
           <div class="pc-top"><span class="pc-idx">07</span><span class="pc-line"></span></div>
           <h3>Online Intelligent Pipe Inspection System</h3>
@@ -222,7 +201,7 @@
         </div>
       </a>
       <a class="pcard pcard--img" href="/en/pipe/cloud-monitoring.html">
-        <div class="pc-img pc-img--fit" style="--pc-bg:url('/assets/products2/cloud-monitoring.jpg')"><img src="/assets/products2/cloud-monitoring.jpg" alt="Cloud" loading="lazy" width="1063" height="895"></div>
+        <div class="pc-img pc-img--fit pc-img--monitoring"><img src="/assets/products2/cloud-monitoring.jpg" alt="Cloud" loading="lazy" width="1063" height="895"></div>
         <div class="pc-body">
           <div class="pc-top"><span class="pc-idx">08</span><span class="pc-line"></span></div>
           <h3>Cloud-Based Extrusion Monitoring System</h3>
